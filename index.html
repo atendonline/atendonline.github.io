@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA. Serviços de construção civil, alvenaria, reformas, instalações e acabamento em São Paulo.">
+<meta name="theme-color" content="#172b3a">
+<title>Ramos Manutenção e Construção LTDA | Construção e Reformas</title>
+<style>
+:root{--navy:#172b3a;--navy2:#203d50;--orange:#e69a42;--ink:#24313a;--muted:#65727b;--paper:#f5f7f8;--white:#fff;--line:#e3e8eb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.65}a{color:inherit}.wrap{width:min(1140px,92%);margin:auto}
+header{position:sticky;top:0;background:#fff;z-index:10;border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;color:var(--navy);letter-spacing:.2px}.mark{width:42px;height:42px;background:var(--orange);color:var(--navy);display:grid;place-items:center;border-radius:9px;font-weight:900;font-size:20px}.brand small{display:block;font-size:10px;letter-spacing:1.5px;color:var(--muted);font-weight:700}.links{display:flex;gap:24px;align-items:center}.links a{text-decoration:none;font-size:14px;font-weight:650;color:#354752}.links a:hover{color:#bd7627}.menu{display:none;background:none;border:0;font-size:26px;color:var(--navy)}
+.hero{background:linear-gradient(110deg,rgba(15,35,49,.96),rgba(23,43,58,.83)),linear-gradient(45deg,#344d5c,#172b3a);color:#fff;padding:100px 0 105px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid #ffffff20;border-radius:50%;right:-90px;top:-160px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff06}.eyebrow{color:#f2b66d;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:800}.hero h1{font-size:clamp(36px,5vw,60px);line-height:1.08;max-width:760px;margin:18px 0}.hero p{font-size:18px;color:#e0e8ed;max-width:650px;margin:0 0 30px}.btn{display:inline-block;background:var(--orange);color:#172b3a;text-decoration:none;font-weight:800;padding:13px 22px;border-radius:5px}.btn:hover{background:#f0b66f}.hero-note{display:inline-block;margin-left:15px;color:#d7e0e5;font-size:13px}
+section{padding:76px 0}.section-head{max-width:700px;margin-bottom:35px}.section-head h2{font-size:clamp(28px,3.5vw,40px);line-height:1.2;color:var(--navy);margin:8px 0 12px}.section-head p{color:var(--muted);margin:0}.kicker{font-size:12px;color:#bd7627;text-transform:uppercase;letter-spacing:1.8px;font-weight:800}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-panel{background:var(--paper);padding:34px;border-left:4px solid var(--orange);border-radius:4px}.about-panel strong{color:var(--navy)}.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}.fact{padding:17px;background:#fff;border:1px solid var(--line);border-radius:5px}.fact b{display:block;color:var(--navy);font-size:14px}.fact span{font-size:12px;color:var(--muted)}
+.services{background:var(--paper)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:#fff;padding:25px;border:1px solid var(--line);border-radius:6px;min-height:175px}.service .num{color:#c17a2c;font-size:12px;font-weight:800;letter-spacing:1px}.service h3{color:var(--navy);font-size:18px;margin:10px 0 7px}.service p{font-size:14px;color:var(--muted);margin:0}
+.callout{background:var(--navy);color:#fff;padding:48px 0}.callout-inner{display:flex;justify-content:space-between;align-items:center;gap:25px}.callout h2{font-size:28px;margin:0 0 6px}.callout p{margin:0;color:#d7e0e5}
+.legal{background:#fff}.legal-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.legal-card{border:1px solid var(--line);padding:28px;border-radius:6px}.legal-card h3{color:var(--navy);margin-top:0}.legal-card h4{margin:20px 0 5px;color:var(--navy);font-size:15px}.legal-card p,.legal-card li{font-size:13px;color:#58656e}.legal-card ul{padding-left:19px}.notice{background:#fff7eb;border:1px solid #f0d7b5;padding:14px 17px;border-radius:5px;color:#75501f;font-size:12px;margin-bottom:20px}
+footer{background:#102330;color:#d7e0e5;padding:55px 0 22px}.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:35px}.footer-title{color:#fff;font-size:16px;margin:0 0 14px}.footer-brand{color:#fff;font-weight:800;font-size:19px}.footer p,.footer a{font-size:13px;color:#c3d0d7}.footer a{display:block;text-decoration:none;margin:7px 0}.footer a:hover{color:#f2b66d}.legal-line{border-top:1px solid #ffffff20;margin-top:35px;padding-top:18px;font-size:11px;color:#9fb0ba;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:20px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu{display:block}.about{grid-template-columns:1fr;gap:25px}.cards{grid-template-columns:1fr 1fr}.legal-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}.callout-inner{align-items:flex-start;flex-direction:column}.hero{padding:76px 0}}
+@media(max-width:520px){.cards,.footer-grid{grid-template-columns:1fr}.hero-note{display:block;margin:15px 0 0}.facts{grid-template-columns:1fr 1fr}section{padding:58px 0}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#inicio"><span class="mark">R</span><span>RAMOS<small>MANUTENÇÃO E CONSTRUÇÃO</small></span></a>
+  <button class="menu" aria-label="Abrir menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+  <nav class="links">
+   <a href="#inicio">Início</a><a href="#empresa">A empresa</a><a href="#servicos">Serviços</a><a href="#privacidade">Privacidade</a><a href="#termos">Termos de uso</a><a href="#contato">Contato</a>
+  </nav>
+ </div>
+</header>
+<main>
+<section class="hero" id="inicio">
+ <div class="wrap">
+  <div class="eyebrow">Construção • Manutenção • Reformas</div>
+  <h1>Soluções para construir, renovar e cuidar dos seus espaços.</h1>
+  <p>A RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA atua em atividades da construção civil, obras de alvenaria, instalações, acabamentos e serviços especializados para obras.</p>
+  <a class="btn" href="#contato">Entre em contato</a><span class="hero-note">Empresa com situação cadastral ativa</span>
+ </div>
+</section>
+<section id="empresa">
+ <div class="wrap about">
+  <div>
+   <div class="kicker">Quem somos</div>
+   <div class="section-head"><h2>Compromisso com cada etapa da obra.</h2><p>A RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA é uma sociedade empresária limitada, constituída em 5 de junho de 2024, com atividade principal registrada em obras de alvenaria e atividades secundárias relacionadas à construção e manutenção predial.</p></div>
+   <p>Nosso escopo cadastral abrange diferentes frentes de serviços, desde preparação e administração de obras até instalações e acabamentos. Cada serviço deve ser contratado conforme a necessidade do projeto, orçamento, disponibilidade e requisitos técnicos aplicáveis.</p>
+  </div>
+  <div class="about-panel">
+   <strong>Informações da empresa</strong>
+   <div class="facts">
+    <div class="fact"><b>05/06/2024</b><span>Data de constituição</span></div>
+    <div class="fact"><b>EPP</b><span>Porte empresarial</span></div>
+    <div class="fact"><b>206-2</b><span>Sociedade Empresária Limitada</span></div>
+    <div class="fact"><b>Ativa</b><span>Situação cadastral no documento</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="services" id="servicos">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">O que fazemos</div><h2>Áreas de atuação</h2><p>Atividades econômicas constantes no comprovante de inscrição e situação cadastral da empresa.</p></div>
+  <div class="cards">
+   <article class="service"><span class="num">01 / OBRAS</span><h3>Obras de alvenaria</h3><p>Execução de serviços de alvenaria e atividades correlatas de construção.</p></article>
+   <article class="service"><span class="num">02 / CONSTRUÇÃO</span><h3>Construção de edifícios</h3><p>Atividades de construção de edifícios e administração de obras.</p></article>
+   <article class="service"><span class="num">03 / INSTALAÇÕES</span><h3>Instalações hidráulicas e sanitárias</h3><p>Instalações hidráulicas, sanitárias e de gás.</p></article>
+   <article class="service"><span class="num">04 / INSTALAÇÕES</span><h3>Instalações elétricas</h3><p>Instalação e manutenção elétrica.</p></article>
+   <article class="service"><span class="num">05 / CLIMATIZAÇÃO</span><h3>Ar-condicionado e ventilação</h3><p>Instalação e manutenção de sistemas centrais de ar-condicionado, ventilação e refrigeração.</p></article>
+   <article class="service"><span class="num">06 / ACABAMENTO</span><h3>Pintura e revestimentos</h3><p>Pintura de edifícios, aplicação de revestimentos e resinas em interiores e exteriores.</p></article>
+   <article class="service"><span class="num">07 / ACABAMENTO</span><h3>Gesso, estuque e impermeabilização</h3><p>Obras de acabamento em gesso e estuque e impermeabilização em obras de engenharia civil.</p></article>
+   <article class="service"><span class="num">08 / INSTALAÇÃO</span><h3>Portas, janelas e divisórias</h3><p>Instalação de portas, janelas, tetos, divisórias e armários embutidos.</p></article>
+   <article class="service"><span class="num">09 / METAL E MADEIRA</span><h3>Esquadrias e serralheria</h3><p>Fabricação de esquadrias de metal, artigos de serralheria e artigos de carpintaria para construção.</p></article>
+   <article class="service"><span class="num">10 / ESTRUTURAS</span><h3>Armações metálicas</h3><p>Serviços de confecção de armações metálicas para a construção.</p></article>
+   <article class="service"><span class="num">11 / PREPARAÇÃO</span><h3>Preparação de canteiro e terreno</h3><p>Preparação de canteiro e limpeza de terreno.</p></article>
+   <article class="service"><span class="num">12 / ÁREAS EXTERNAS</span><h3>Atividades paisagísticas</h3><p>Serviços e atividades paisagísticas.</p></article>
+   <article class="service"><span class="num">13 / SERVIÇOS ESPECIALIZADOS</span><h3>Outros serviços para construção</h3><p>Serviços especializados para construção não especificados anteriormente.</p></article>
+  </div>
+ </div>
+</section>
+<div class="callout">
+ <div class="wrap callout-inner"><div><h2>Vamos conversar sobre seu projeto?</h2><p>Entre em contato para apresentar sua necessidade e solicitar informações.</p></div><a class="btn" href="tel:+551197335725">Ligar para a empresa</a></div>
+</div>
+<section class="legal" id="privacidade">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Transparência e proteção de dados</div><h2>Política de Privacidade</h2><p>Esta política descreve como os dados pessoais podem ser tratados no contexto dos contatos e serviços da empresa.</p></div>
+<article class="legal-card">
+   <h3>1. Identificação do controlador</h3>
+   <p>RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA, CNPJ 55.401.557/0001-26, com endereço na Rua Dragões da Independência, nº 49, Vila Gustavo, São Paulo/SP, CEP 02253-000. Para assuntos relacionados a esta política, utilize os contatos informados no rodapé deste site.</p>
+   <h4>2. Dados pessoais que podem ser tratados</h4><h4>3. Finalidades e bases legais</h4><p>Os dados poderão ser utilizados para responder a solicitações, elaborar orçamentos, manter contato, executar contratos, cumprir obrigações legais ou regulatórias, exercer direitos e proteger interesses legítimos da empresa ou de terceiros. O tratamento será realizado com fundamento legal aplicável, conforme a Lei nº 13.709/2018 (LGPD), incluindo procedimentos preliminares relacionados a contrato, execução contratual, cumprimento de obrigação legal, exercício regular de direitos, legítimo interesse ou consentimento, quando cabível.</p>
+   <h4>4. Compartilhamento</h4><p>Os dados não devem ser comercializados. Poderão ser compartilhados na medida necessária com prestadores de serviços que apoiem atividades administrativas, tecnológicas, contábeis ou operacionais, bem como com autoridades públicas quando houver obrigação ou fundamento legal. A empresa deverá limitar o compartilhamento ao necessário para a finalidade correspondente.</p>
+   <h4>5. Armazenamento e segurança</h4><p>Os dados serão mantidos pelo período necessário às finalidades informadas e ao cumprimento de prazos legais, regulatórios ou de defesa de direitos. Devem ser adotadas medidas técnicas e administrativas razoáveis para proteger os dados contra acessos não autorizados e situações acidentais ou ilícitas de destruição, perda, alteração ou divulgação.</p>
+   <h4>6. Direitos dos titulares</h4><p>Nos termos da LGPD, o titular poderá solicitar confirmação da existência de tratamento, acesso, correção, anonimização, bloqueio ou eliminação nos casos legais, portabilidade quando aplicável, informação sobre compartilhamentos, revogação do consentimento e demais direitos previstos em lei.</p>
+   <h4>7. Cookies e tecnologias semelhantes</h4><p>O site poderá utilizar cookies estritamente necessários ao seu funcionamento. Caso sejam implementados cookies de análise, publicidade ou outras tecnologias não essenciais, esta política deverá ser atualizada para explicar suas finalidades e oferecer os controles ou escolhas legalmente exigidos.</p>
+   <h4>8. Links externos</h4><p>O site poderá conter links para páginas de terceiros. A empresa não controla as políticas e práticas de privacidade desses ambientes, cabendo ao visitante consultá-las diretamente.</p>
+   <h4>9. Atualizações e contato</h4><p>Esta política poderá ser atualizada para refletir alterações legais ou operacionais. A versão vigente será disponibilizada nesta página. Para exercer direitos ou esclarecer dúvidas, entre em contato pelos dados cadastrais indicados no rodapé.</p>
+   <p><strong>Última atualização: 3 de dezembro de 2026.</strong></p>
+  </article>
+ </div>
+</section>
+<section id="termos" style="background:var(--paper)">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Regras de utilização</div><h2>Termos e Condições de Uso</h2><p>Condições gerais para acesso e utilização deste site institucional.</p></div>
+<article class="legal-card">
+   <h3>1. Aceitação</h3><p>Ao acessar este site, o usuário declara que leu e compreendeu estes Termos e Condições de Uso. Caso não concorde com alguma disposição, deverá interromper a navegação.</p>
+   <h4>2. Finalidade do site</h4><p>Este site tem caráter institucional e informativo, apresentando a empresa e suas áreas de atuação. As informações não constituem proposta comercial vinculante, orçamento definitivo ou garantia de contratação.</p>
+   <h4>3. Solicitações e contratação</h4><p>Pedidos de contato ou orçamento estão sujeitos à análise da necessidade apresentada, disponibilidade, visita técnica quando necessária, definição de escopo, preço, prazo e formalização das condições entre as partes. A contratação somente será considerada concluída após a aceitação expressa das condições comerciais aplicáveis.</p>
+   <h4>4. Uso permitido</h4><p>O usuário compromete-se a utilizar o site de forma lícita, sem tentar comprometer sua segurança, acessar áreas não autorizadas, inserir conteúdo malicioso ou praticar atos que prejudiquem a empresa ou terceiros.</p>
+   <h4>5. Propriedade intelectual</h4><p>Os textos, elementos visuais, marcas e demais conteúdos deste site são protegidos pela legislação aplicável. Não é permitida sua reprodução ou utilização comercial sem autorização, salvo nas hipóteses permitidas por lei.</p>
+   <h4>6. Precisão das informações e disponibilidade</h4><p>A empresa busca manter as informações claras e atualizadas, mas não garante que o site esteja permanentemente disponível ou livre de erros. Conteúdos e serviços descritos poderão ser alterados, corrigidos ou removidos.</p>
+   <h4>7. Links e serviços de terceiros</h4><p>Links externos são disponibilizados apenas para conveniência. A empresa não se responsabiliza pelo conteúdo, disponibilidade, segurança ou práticas de terceiros.</p>
+   <h4>8. Limitação de responsabilidade</h4><p>Na extensão permitida pela legislação, a empresa não será responsável por danos decorrentes de indisponibilidade temporária, falhas de conexão, uso inadequado do site ou decisões tomadas exclusivamente com base em informações gerais aqui publicadas. Esta disposição não afasta responsabilidades que não possam ser limitadas por lei.</p>
+   <h4>9. Privacidade</h4><p>O tratamento de dados pessoais relacionado à navegação e aos contatos seguirá a Política de Privacidade, observada a legislação brasileira aplicável, especialmente a LGPD.</p>
+   <h4>10. Legislação e foro</h4><p>Estes termos são regidos pelas leis da República Federativa do Brasil. Eventuais controvérsias serão submetidas ao foro competente, respeitadas as regras legais de competência e proteção do consumidor, quando aplicáveis.</p>
+   <h4>11. Alterações</h4><p>Estes termos poderão ser atualizados a qualquer momento. A versão publicada nesta página será a referência para o uso do site a partir de sua disponibilização.</p>
+   <p><strong>Última atualização: 3 de dezembro de 2026.</strong></p>
+  </article>
+ </div>
+</section>
+</main>
+<footer id="contato">
+ <div class="wrap">
+  <div class="footer-grid">
+   <div><div class="footer-brand">RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA</div><p>Construção civil, manutenção, instalações e serviços de acabamento.</p></div>
+   <div><h3 class="footer-title">Contato e endereço</h3><p>Rua Dragões da Independência, nº 49<br>Vila Gustavo – São Paulo/SP<br>CEP 02253-000</p><p>Telefone: (11) 9733-5725</p></div>
+   <div><h3 class="footer-title">Dados cadastrais</h3><p><strong>Razão social:</strong> RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA</p><p><strong>CNPJ:</strong> 55.401.557/0001-26</p><p><strong>Natureza jurídica:</strong> Sociedade Empresária Limitada</p><p><strong>Porte:</strong> EPP</p><p><strong>Situação cadastral:</strong> Ativa</p></div>
+  </div>
+  <div class="legal-line"><span>© 2026 RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA. Todos os direitos reservados.</span><span>Política de Privacidade · Termos e Condições de Uso</span></div>
+ </div>
+</footer>
+</body>
+</html>
