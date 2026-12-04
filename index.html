@@ -1,132 +1,804 @@
+
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA. Serviços de construção civil, alvenaria, reformas, instalações e acabamento em São Paulo.">
-<meta name="theme-color" content="#172b3a">
-<title>Ramos Manutenção e Construção LTDA | Construção e Reformas</title>
+<title>Central de Atendimento 24h — Grupo Quinto</title>
+<meta name="description" content="Central de atendimento do Grupo Quinto. Suporte e orientações pelo WhatsApp, com canal disponível 24 horas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <style>
-:root{--navy:#172b3a;--navy2:#203d50;--orange:#e69a42;--ink:#24313a;--muted:#65727b;--paper:#f5f7f8;--white:#fff;--line:#e3e8eb}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.65}a{color:inherit}.wrap{width:min(1140px,92%);margin:auto}
-header{position:sticky;top:0;background:#fff;z-index:10;border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;color:var(--navy);letter-spacing:.2px}.mark{width:42px;height:42px;background:var(--orange);color:var(--navy);display:grid;place-items:center;border-radius:9px;font-weight:900;font-size:20px}.brand small{display:block;font-size:10px;letter-spacing:1.5px;color:var(--muted);font-weight:700}.links{display:flex;gap:24px;align-items:center}.links a{text-decoration:none;font-size:14px;font-weight:650;color:#354752}.links a:hover{color:#bd7627}.menu{display:none;background:none;border:0;font-size:26px;color:var(--navy)}
-.hero{background:linear-gradient(110deg,rgba(15,35,49,.96),rgba(23,43,58,.83)),linear-gradient(45deg,#344d5c,#172b3a);color:#fff;padding:100px 0 105px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid #ffffff20;border-radius:50%;right:-90px;top:-160px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff06}.eyebrow{color:#f2b66d;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:800}.hero h1{font-size:clamp(36px,5vw,60px);line-height:1.08;max-width:760px;margin:18px 0}.hero p{font-size:18px;color:#e0e8ed;max-width:650px;margin:0 0 30px}.btn{display:inline-block;background:var(--orange);color:#172b3a;text-decoration:none;font-weight:800;padding:13px 22px;border-radius:5px}.btn:hover{background:#f0b66f}.hero-note{display:inline-block;margin-left:15px;color:#d7e0e5;font-size:13px}
-section{padding:76px 0}.section-head{max-width:700px;margin-bottom:35px}.section-head h2{font-size:clamp(28px,3.5vw,40px);line-height:1.2;color:var(--navy);margin:8px 0 12px}.section-head p{color:var(--muted);margin:0}.kicker{font-size:12px;color:#bd7627;text-transform:uppercase;letter-spacing:1.8px;font-weight:800}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-panel{background:var(--paper);padding:34px;border-left:4px solid var(--orange);border-radius:4px}.about-panel strong{color:var(--navy)}.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}.fact{padding:17px;background:#fff;border:1px solid var(--line);border-radius:5px}.fact b{display:block;color:var(--navy);font-size:14px}.fact span{font-size:12px;color:var(--muted)}
-.services{background:var(--paper)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:#fff;padding:25px;border:1px solid var(--line);border-radius:6px;min-height:175px}.service .num{color:#c17a2c;font-size:12px;font-weight:800;letter-spacing:1px}.service h3{color:var(--navy);font-size:18px;margin:10px 0 7px}.service p{font-size:14px;color:var(--muted);margin:0}
-.callout{background:var(--navy);color:#fff;padding:48px 0}.callout-inner{display:flex;justify-content:space-between;align-items:center;gap:25px}.callout h2{font-size:28px;margin:0 0 6px}.callout p{margin:0;color:#d7e0e5}
-.legal{background:#fff}.legal-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.legal-card{border:1px solid var(--line);padding:28px;border-radius:6px}.legal-card h3{color:var(--navy);margin-top:0}.legal-card h4{margin:20px 0 5px;color:var(--navy);font-size:15px}.legal-card p,.legal-card li{font-size:13px;color:#58656e}.legal-card ul{padding-left:19px}.notice{background:#fff7eb;border:1px solid #f0d7b5;padding:14px 17px;border-radius:5px;color:#75501f;font-size:12px;margin-bottom:20px}
-footer{background:#102330;color:#d7e0e5;padding:55px 0 22px}.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:35px}.footer-title{color:#fff;font-size:16px;margin:0 0 14px}.footer-brand{color:#fff;font-weight:800;font-size:19px}.footer p,.footer a{font-size:13px;color:#c3d0d7}.footer a{display:block;text-decoration:none;margin:7px 0}.footer a:hover{color:#f2b66d}.legal-line{border-top:1px solid #ffffff20;margin-top:35px;padding-top:18px;font-size:11px;color:#9fb0ba;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-@media(max-width:800px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:20px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu{display:block}.about{grid-template-columns:1fr;gap:25px}.cards{grid-template-columns:1fr 1fr}.legal-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}.callout-inner{align-items:flex-start;flex-direction:column}.hero{padding:76px 0}}
-@media(max-width:520px){.cards,.footer-grid{grid-template-columns:1fr}.hero-note{display:block;margin:15px 0 0}.facts{grid-template-columns:1fr 1fr}section{padding:58px 0}}
+:root{
+  --primary:#1565c0;
+  --primary-dark:#0d47a1;
+  --primary-light:#64b5f6;
+  --navy:#14213d;
+  --navy-dark:#0b1526;
+  --accent:#25d366;
+  --accent-dark:#1eb85a;
+  --text:#1f2430;
+  --text-light:#5b6472;
+  --text-muted:#8a93a3;
+  --bg:#ffffff;
+  --bg-soft:#faf7f5;
+  --border:#ece5e0;
+  --radius:18px;
+  --radius-sm:10px;
+  --shadow:0 8px 30px rgba(20,33,61,.10);
+  --shadow-lg:0 20px 50px rgba(20,33,61,.16);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter',sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.65;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+strong{font-weight:700}
+
+/* ---------- ANIMAÇÕES ---------- */
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes pulse{0%,100%{box-shadow:0 4px 20px rgba(37,211,102,.45),0 0 0 0 rgba(37,211,102,.45)}50%{box-shadow:0 4px 20px rgba(37,211,102,.45),0 0 0 18px rgba(37,211,102,0)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.animate{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s cubic-bezier(.16,1,.3,1)}
+.animate.visible{opacity:1;transform:translateY(0)}
+.delay-1{transition-delay:.1s}.delay-2{transition-delay:.2s}.delay-3{transition-delay:.3s}.delay-4{transition-delay:.4s}
+
+/* ---------- TOP BAR ---------- */
+.top-bar{
+  background:var(--navy-dark);
+  color:#fff;
+  padding:10px 24px;
+  display:flex;justify-content:center;align-items:center;gap:16px;
+  font-size:.85rem;font-weight:500;flex-wrap:wrap;text-align:center;
+}
+.top-bar i{color:var(--accent);margin-right:6px}
+.top-bar a{
+  background:var(--accent);color:#fff;font-weight:700;
+  padding:7px 18px;border-radius:50px;font-size:.8rem;
+  transition:.3s;display:inline-flex;align-items:center;gap:7px;
+}
+.top-bar a:hover{background:var(--accent-dark);transform:translateY(-1px)}
+
+/* ---------- NAVBAR ---------- */
+.navbar{
+  position:sticky;top:0;z-index:1000;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--border);
+  padding:14px 40px;
+  display:flex;justify-content:space-between;align-items:center;
+  transition:.3s;
+}
+.navbar.scrolled{box-shadow:var(--shadow);padding:10px 40px}
+.logo{font-size:1.25rem;font-weight:800;color:var(--navy);display:flex;align-items:center;gap:9px}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--primary-dark));
+  color:#fff;display:flex;align-items:center;justify-content:center;font-size:.95rem;
+}
+.logo span em{font-style:normal;color:var(--primary)}
+.nav-links{display:flex;gap:30px}
+.nav-links a{font-size:.9rem;font-weight:600;color:var(--text-light);position:relative;transition:.3s}
+.nav-links a::after{content:'';position:absolute;bottom:-5px;left:0;width:0;height:2px;background:var(--primary);transition:.3s}
+.nav-links a:hover{color:var(--primary)}
+.nav-links a:hover::after{width:100%}
+.nav-cta{
+  background:linear-gradient(135deg,var(--accent),var(--accent-dark));
+  color:#fff;padding:10px 22px;border-radius:50px;font-weight:700;font-size:.85rem;
+  display:inline-flex;align-items:center;gap:8px;transition:.3s;
+}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(37,211,102,.35)}
+.mobile-toggle{display:none;background:none;border:none;font-size:1.4rem;color:var(--navy);cursor:pointer}
+
+/* ---------- HERO ---------- */
+.hero{
+  position:relative;
+  background:
+    linear-gradient(rgba(6,20,45,.72),rgba(6,20,45,.62)),
+    url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920&q=80') center/cover no-repeat;
+  color:#fff;
+  padding:90px 24px 110px;
+  overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 15% 20%,rgba(66,165,245,.22),transparent 45%),
+    radial-gradient(circle at 85% 80%,rgba(37,211,102,.08),transparent 40%);
+}
+.hero::after{
+  content:'';position:absolute;bottom:-2px;left:0;right:0;height:90px;
+  background:linear-gradient(to top,var(--bg),transparent);
+}
+.hero-grid{
+  position:relative;z-index:2;max-width:1140px;margin:0 auto;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  padding:7px 18px;border-radius:50px;font-size:.8rem;font-weight:600;margin-bottom:22px;
+}
+.hero-badge i{color:var(--accent)}
+.hero h1{
+  font-size:clamp(2.1rem,4.6vw,3.4rem);font-weight:800;line-height:1.15;margin-bottom:20px;
+}
+.hero h1 span{color:var(--primary-light)}
+.hero p{font-size:clamp(1rem,1.6vw,1.15rem);color:rgba(255,255,255,.82);max-width:520px;margin-bottom:34px}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap}
+.btn-wa{
+  display:inline-flex;align-items:center;gap:10px;
+  background:linear-gradient(135deg,var(--accent),var(--accent-dark));
+  color:#fff;padding:16px 34px;border-radius:50px;font-weight:700;font-size:.95rem;
+  box-shadow:0 4px 20px rgba(37,211,102,.4);transition:.3s;
+}
+.btn-wa:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(37,211,102,.5)}
+.btn-wa i{font-size:1.15rem}
+.btn-ghost{
+  display:inline-flex;align-items:center;gap:10px;
+  border:1.5px solid rgba(255,255,255,.4);color:#fff;
+  padding:16px 30px;border-radius:50px;font-weight:600;font-size:.95rem;transition:.3s;
+}
+.btn-ghost:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.hero-trust{display:flex;gap:26px;margin-top:38px;flex-wrap:wrap}
+.hero-trust div{display:flex;align-items:center;gap:9px;font-size:.85rem;color:rgba(255,255,255,.75)}
+.hero-trust i{color:var(--accent)}
+.hero-card{
+  background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.15);
+  backdrop-filter:blur(12px);
+  border-radius:24px;padding:34px;
+  animation:float 6s ease-in-out infinite;
+}
+.hero-card h3{font-size:1.05rem;font-weight:700;margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.hero-card h3 i{color:var(--accent)}
+.hero-card-item{
+  display:flex;gap:14px;align-items:flex-start;
+  padding:13px 0;border-bottom:1px solid rgba(255,255,255,.1);
+}
+.hero-card-item:last-child{border-bottom:none}
+.hero-card-item .ic{
+  width:38px;height:38px;min-width:38px;border-radius:10px;
+  background:rgba(21,101,192,.25);color:var(--primary-light);
+  display:flex;align-items:center;justify-content:center;font-size:.9rem;
+}
+.hero-card-item p{font-size:.88rem;color:rgba(255,255,255,.85);margin:0}
+.hero-card-item strong{display:block;font-size:.92rem}
+
+section{padding:90px 24px}
+.container{max-width:1140px;margin:0 auto}
+
+.section-header{text-align:center;max-width:640px;margin:0 auto 56px}
+.section-label{
+  display:inline-block;background:linear-gradient(135deg,var(--primary),var(--primary-dark));
+  color:#fff;padding:6px 16px;border-radius:50px;font-size:.72rem;font-weight:700;
+  text-transform:uppercase;letter-spacing:1.2px;margin-bottom:16px;
+}
+.section-header h2{font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;color:var(--navy);line-height:1.2;margin-bottom:14px}
+.section-header p{color:var(--text-muted);font-size:1.05rem}
+
+/* ---------- SERVIÇOS ---------- */
+.services{background:var(--bg-soft)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px}
+.service-card{
+  background:#fff;border:1px solid var(--border);border-radius:var(--radius);
+  padding:36px 30px;transition:.35s;position:relative;overflow:hidden;
+}
+.service-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:4px;
+  background:linear-gradient(90deg,var(--primary),var(--accent));
+  transform:scaleX(0);transform-origin:left;transition:.4s;
+}
+.service-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg);border-color:transparent}
+.service-card:hover::before{transform:scaleX(1)}
+.service-icon{
+  width:56px;height:56px;border-radius:15px;color:#fff;font-size:1.3rem;
+  display:flex;align-items:center;justify-content:center;margin-bottom:22px;
+  transition:.3s;
+}
+.service-card:hover .service-icon{transform:scale(1.1) rotate(-5deg)}
+.ic-red{background:linear-gradient(135deg,var(--primary-light),var(--primary-dark))}
+.ic-green{background:linear-gradient(135deg,var(--accent),var(--accent-dark))}
+.ic-navy{background:linear-gradient(135deg,#2b3f6b,var(--navy))}
+.ic-orange{background:linear-gradient(135deg,#ff9f43,#f2731d)}
+.service-card h3{font-size:1.15rem;font-weight:700;color:var(--navy);margin-bottom:10px}
+.service-card p{font-size:.93rem;color:var(--text-light);margin-bottom:22px}
+.card-btn{
+  display:flex;align-items:center;justify-content:center;gap:9px;width:100%;
+  padding:13px;border-radius:var(--radius-sm);font-weight:700;font-size:.88rem;
+  color:#fff;transition:.3s;border:none;cursor:pointer;font-family:inherit;
+}
+.card-btn.wa{background:linear-gradient(135deg,var(--accent),var(--accent-dark))}
+.card-btn.wa:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(37,211,102,.35)}
+
+/* ---------- COMO FUNCIONA ---------- */
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;position:relative}
+.step-card{text-align:center;padding:30px 20px;position:relative}
+.step-num{
+  width:66px;height:66px;border-radius:50%;margin:0 auto 22px;
+  background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:1.5rem;font-weight:800;
+  box-shadow:0 10px 26px rgba(21,101,192,.3);position:relative;z-index:2;transition:.3s;
+}
+.step-card:hover .step-num{transform:scale(1.12)}
+.step-card h3{font-size:1.15rem;font-weight:700;color:var(--navy);margin-bottom:10px}
+.step-card p{font-size:.93rem;color:var(--text-light)}
+.step-line{
+  position:absolute;top:62px;left:18%;right:18%;height:2px;z-index:1;
+  background:linear-gradient(90deg,var(--primary),var(--accent));opacity:.2;
+}
+.steps-cta{text-align:center;margin-top:52px}
+
+/* ---------- VANTAGENS ---------- */
+.advantages{background:var(--bg-soft)}
+.adv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.adv-item{
+  background:#fff;border:1px solid var(--border);border-radius:var(--radius);
+  padding:30px 26px;transition:.3s;
+}
+.adv-item:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:transparent}
+.adv-item .ic{
+  width:50px;height:50px;border-radius:13px;margin-bottom:18px;
+  background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:1.1rem;
+  box-shadow:0 6px 18px rgba(21,101,192,.25);
+}
+.adv-item h4{font-size:1.05rem;font-weight:700;color:var(--navy);margin-bottom:8px}
+.adv-item p{font-size:.9rem;color:var(--text-light)}
+
+/* ---------- FAQ ---------- */
+.faq-list{max-width:780px;margin:0 auto}
+.faq-item{
+  background:#fff;border:1px solid var(--border);border-radius:var(--radius-sm);
+  margin-bottom:14px;overflow:hidden;transition:.3s;
+}
+.faq-item.open{border-color:var(--primary);box-shadow:var(--shadow)}
+.faq-question{
+  width:100%;background:none;border:none;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:16px;
+  padding:20px 24px;font-family:inherit;font-size:1rem;font-weight:600;color:var(--navy);
+  text-align:left;transition:.3s;
+}
+.faq-question:hover{color:var(--primary)}
+.faq-question i{transition:.3s;color:var(--primary);font-size:.85rem}
+.faq-item.open .faq-question i{transform:rotate(180deg)}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq-answer p{padding:0 24px 22px;font-size:.93rem;color:var(--text-light)}
+.faq-answer a{color:var(--accent-dark);font-weight:600}
+
+/* ---------- CTA FINAL ---------- */
+.cta-final{
+  background:linear-gradient(135deg,#0d47a1,#081d3d);
+  color:#fff;text-align:center;position:relative;overflow:hidden;
+}
+.cta-final::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(circle at 20% 30%,rgba(21,101,192,.25),transparent 50%),
+             radial-gradient(circle at 80% 70%,rgba(37,211,102,.15),transparent 45%);
+}
+.cta-final .container{position:relative;z-index:2}
+.cta-final h2{font-size:clamp(1.7rem,3.5vw,2.4rem);font-weight:800;margin-bottom:14px}
+.cta-final h2 span{color:var(--accent)}
+.cta-final p{color:rgba(255,255,255,.78);max-width:560px;margin:0 auto 34px;font-size:1.05rem}
+
+/* ---------- FOOTER ---------- */
+.footer{background:var(--navy-dark);color:#fff;padding:56px 24px 28px}
+.footer-grid{
+  max-width:1140px;margin:0 auto 36px;
+  display:grid;grid-template-columns:1.3fr 1fr 1.1fr 1.4fr;gap:36px;
+}
+.footer .logo{color:#fff;margin-bottom:16px}
+.footer-desc{font-size:.9rem;color:rgba(255,255,255,.6);margin-bottom:20px;max-width:320px}
+.footer h4{font-size:.95rem;font-weight:700;margin-bottom:16px;color:#fff}
+.footer-links li{margin-bottom:10px}
+.footer-links a{font-size:.88rem;color:rgba(255,255,255,.65);transition:.3s;display:inline-flex;align-items:center;gap:8px}
+.footer-links a:hover{color:var(--accent)}
+.footer-links a i{font-size:.75rem}
+.footer-bottom{
+  max-width:1140px;margin:0 auto;padding-top:24px;
+  border-top:1px solid rgba(255,255,255,.1);
+  display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;
+  font-size:.82rem;color:rgba(255,255,255,.45);
+}
+.footer-legal{display:flex;gap:20px}
+.footer-company{max-width:1140px;margin:0 auto 18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.07);font-size:9px;line-height:1.5;color:rgba(255,255,255,.48)}
+.footer-company strong{font-weight:600;color:rgba(255,255,255,.55)}
+.footer-legal button{
+  background:none;border:none;color:rgba(255,255,255,.65);font-family:inherit;
+  font-size:.82rem;cursor:pointer;transition:.3s;display:inline-flex;align-items:center;gap:6px;
+}
+.footer-legal button:hover{color:var(--accent)}
+
+/* ---------- BOTÃO FLUTUANTE ---------- */
+.wa-float{
+  position:fixed;bottom:24px;right:24px;z-index:9998;
+  width:60px;height:60px;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--accent-dark));
+  color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.7rem;
+  box-shadow:0 4px 20px rgba(37,211,102,.45);
+  animation:pulse 2.2s infinite;transition:.3s;
+}
+.wa-float:hover{transform:scale(1.1)}
+.wa-float::after{
+  content:'Fale conosco';position:absolute;right:72px;top:50%;transform:translateY(-50%);
+  background:var(--navy-dark);color:#fff;font-size:.78rem;font-weight:600;
+  padding:8px 14px;border-radius:8px;white-space:nowrap;
+  opacity:0;pointer-events:none;transition:.3s;
+}
+.wa-float:hover::after{opacity:1}
+
+/* ---------- MODAL ---------- */
+.modal-overlay{
+  position:fixed;inset:0;background:rgba(11,21,38,.78);
+  backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;
+  z-index:9999;padding:20px;opacity:0;transition:opacity .3s;
+}
+.modal-overlay.active{display:flex;opacity:1}
+.modal-card{
+  background:#fff;max-width:640px;width:100%;max-height:82vh;overflow-y:auto;
+  border-radius:var(--radius);padding:42px 38px;position:relative;
+  transform:translateY(24px) scale(.98);transition:transform .35s cubic-bezier(.16,1,.3,1);
+}
+.modal-overlay.active .modal-card{transform:translateY(0) scale(1)}
+.modal-tag{
+  display:inline-block;background:linear-gradient(135deg,var(--primary),var(--primary-dark));
+  color:#fff;padding:4px 14px;border-radius:50px;font-size:.7rem;font-weight:700;
+  text-transform:uppercase;letter-spacing:1px;margin-bottom:14px;
+}
+.modal-card h2{font-size:1.5rem;font-weight:800;color:var(--navy);margin-bottom:8px}
+.modal-card h3{font-size:1rem;font-weight:700;color:var(--navy);margin:22px 0 8px}
+.modal-card p,.modal-card li{font-size:.93rem;color:var(--text-light);margin-bottom:10px;line-height:1.7}
+.modal-card ul{padding-left:20px;margin-bottom:10px}
+.modal-close{
+  position:absolute;top:16px;right:16px;width:38px;height:38px;border-radius:50%;border:none;
+  background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;
+  font-size:1.3rem;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  transition:.25s;line-height:1;
+}
+.modal-close:hover{transform:rotate(90deg)}
+
+/* ---------- RESPONSIVO ---------- */
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .hero-card{animation:none}
+  .steps-grid{grid-template-columns:1fr;gap:28px}
+  .step-line{display:none}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:28px}
+}
+@media (max-width:768px){
+  .navbar{padding:12px 20px}
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;flex-direction:column;gap:0;padding:10px 0;
+    border-bottom:1px solid var(--border);box-shadow:var(--shadow);
+  }
+  .nav-links.active{display:flex}
+  .nav-links a{display:block;padding:13px 24px}
+  .nav-links a::after{display:none}
+  .nav-cta{display:none}
+  .mobile-toggle{display:block}
+  section{padding:60px 20px}
+  .hero{padding:60px 20px 90px}
+  .hero-actions .btn-wa,.hero-actions .btn-ghost{width:100%;justify-content:center}
+  .modal-card{padding:32px 22px}
+  .footer-grid{grid-template-columns:1fr;gap:28px}
+  .wa-float{width:54px;height:54px;font-size:1.5rem;bottom:18px;right:18px}
+}
 </style>
+<base target="_blank">
+<base target="_blank">
+<base target="_blank">
 </head>
 <body>
-<header>
- <div class="wrap nav">
-  <a class="brand" href="#inicio"><span class="mark">R</span><span>RAMOS<small>MANUTENÇÃO E CONSTRUÇÃO</small></span></a>
-  <button class="menu" aria-label="Abrir menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
-  <nav class="links">
-   <a href="#inicio">Início</a><a href="#empresa">A empresa</a><a href="#servicos">Serviços</a><a href="#privacidade">Privacidade</a><a href="#termos">Termos de uso</a><a href="#contato">Contato</a>
-  </nav>
- </div>
-</header>
-<main>
-<section class="hero" id="inicio">
- <div class="wrap">
-  <div class="eyebrow">Construção • Manutenção • Reformas</div>
-  <h1>Soluções para construir, renovar e cuidar dos seus espaços.</h1>
-  <p>A RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA atua em atividades da construção civil, obras de alvenaria, instalações, acabamentos e serviços especializados para obras.</p>
-  <a class="btn" href="#contato">Entre em contato</a><span class="hero-note">Empresa com situação cadastral ativa</span>
- </div>
-</section>
-<section id="empresa">
- <div class="wrap about">
-  <div>
-   <div class="kicker">Quem somos</div>
-   <div class="section-head"><h2>Compromisso com cada etapa da obra.</h2><p>A RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA é uma sociedade empresária limitada, constituída em 5 de junho de 2024, com atividade principal registrada em obras de alvenaria e atividades secundárias relacionadas à construção e manutenção predial.</p></div>
-   <p>Nosso escopo cadastral abrange diferentes frentes de serviços, desde preparação e administração de obras até instalações e acabamentos. Cada serviço deve ser contratado conforme a necessidade do projeto, orçamento, disponibilidade e requisitos técnicos aplicáveis.</p>
-  </div>
-  <div class="about-panel">
-   <strong>Informações da empresa</strong>
-   <div class="facts">
-    <div class="fact"><b>05/06/2024</b><span>Data de constituição</span></div>
-    <div class="fact"><b>EPP</b><span>Porte empresarial</span></div>
-    <div class="fact"><b>206-2</b><span>Sociedade Empresária Limitada</span></div>
-    <div class="fact"><b>Ativa</b><span>Situação cadastral no documento</span></div>
-   </div>
-  </div>
- </div>
-</section>
-<section class="services" id="servicos">
- <div class="wrap">
-  <div class="section-head"><div class="kicker">O que fazemos</div><h2>Áreas de atuação</h2><p>Atividades econômicas constantes no comprovante de inscrição e situação cadastral da empresa.</p></div>
-  <div class="cards">
-   <article class="service"><span class="num">01 / OBRAS</span><h3>Obras de alvenaria</h3><p>Execução de serviços de alvenaria e atividades correlatas de construção.</p></article>
-   <article class="service"><span class="num">02 / CONSTRUÇÃO</span><h3>Construção de edifícios</h3><p>Atividades de construção de edifícios e administração de obras.</p></article>
-   <article class="service"><span class="num">03 / INSTALAÇÕES</span><h3>Instalações hidráulicas e sanitárias</h3><p>Instalações hidráulicas, sanitárias e de gás.</p></article>
-   <article class="service"><span class="num">04 / INSTALAÇÕES</span><h3>Instalações elétricas</h3><p>Instalação e manutenção elétrica.</p></article>
-   <article class="service"><span class="num">05 / CLIMATIZAÇÃO</span><h3>Ar-condicionado e ventilação</h3><p>Instalação e manutenção de sistemas centrais de ar-condicionado, ventilação e refrigeração.</p></article>
-   <article class="service"><span class="num">06 / ACABAMENTO</span><h3>Pintura e revestimentos</h3><p>Pintura de edifícios, aplicação de revestimentos e resinas em interiores e exteriores.</p></article>
-   <article class="service"><span class="num">07 / ACABAMENTO</span><h3>Gesso, estuque e impermeabilização</h3><p>Obras de acabamento em gesso e estuque e impermeabilização em obras de engenharia civil.</p></article>
-   <article class="service"><span class="num">08 / INSTALAÇÃO</span><h3>Portas, janelas e divisórias</h3><p>Instalação de portas, janelas, tetos, divisórias e armários embutidos.</p></article>
-   <article class="service"><span class="num">09 / METAL E MADEIRA</span><h3>Esquadrias e serralheria</h3><p>Fabricação de esquadrias de metal, artigos de serralheria e artigos de carpintaria para construção.</p></article>
-   <article class="service"><span class="num">10 / ESTRUTURAS</span><h3>Armações metálicas</h3><p>Serviços de confecção de armações metálicas para a construção.</p></article>
-   <article class="service"><span class="num">11 / PREPARAÇÃO</span><h3>Preparação de canteiro e terreno</h3><p>Preparação de canteiro e limpeza de terreno.</p></article>
-   <article class="service"><span class="num">12 / ÁREAS EXTERNAS</span><h3>Atividades paisagísticas</h3><p>Serviços e atividades paisagísticas.</p></article>
-   <article class="service"><span class="num">13 / SERVIÇOS ESPECIALIZADOS</span><h3>Outros serviços para construção</h3><p>Serviços especializados para construção não especificados anteriormente.</p></article>
-  </div>
- </div>
-</section>
-<div class="callout">
- <div class="wrap callout-inner"><div><h2>Vamos conversar sobre seu projeto?</h2><p>Entre em contato para apresentar sua necessidade e solicitar informações.</p></div><a class="btn" href="tel:+551197335725">Ligar para a empresa</a></div>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <span><i class="fas fa-bolt"></i>Central de suporte e atendimento · 24 horas por dia</span>
+  <a href="https://wa.me/5511986403802?text=Ol%C3%A1%21%20Vim%20pela%20central%20de%20suporte%20e%20gostaria%20de%20atendimento.">
+    <i class="fab fa-whatsapp"></i>Falar com atendente
+  </a>
 </div>
-<section class="legal" id="privacidade">
- <div class="wrap">
-  <div class="section-head"><div class="kicker">Transparência e proteção de dados</div><h2>Política de Privacidade</h2><p>Esta política descreve como os dados pessoais podem ser tratados no contexto dos contatos e serviços da empresa.</p></div>
-<article class="legal-card">
-   <h3>1. Identificação do controlador</h3>
-   <p>RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA, CNPJ 55.401.557/0001-26, com endereço na Rua Dragões da Independência, nº 49, Vila Gustavo, São Paulo/SP, CEP 02253-000. Para assuntos relacionados a esta política, utilize os contatos informados no rodapé deste site.</p>
-   <h4>2. Dados pessoais que podem ser tratados</h4><h4>3. Finalidades e bases legais</h4><p>Os dados poderão ser utilizados para responder a solicitações, elaborar orçamentos, manter contato, executar contratos, cumprir obrigações legais ou regulatórias, exercer direitos e proteger interesses legítimos da empresa ou de terceiros. O tratamento será realizado com fundamento legal aplicável, conforme a Lei nº 13.709/2018 (LGPD), incluindo procedimentos preliminares relacionados a contrato, execução contratual, cumprimento de obrigação legal, exercício regular de direitos, legítimo interesse ou consentimento, quando cabível.</p>
-   <h4>4. Compartilhamento</h4><p>Os dados não devem ser comercializados. Poderão ser compartilhados na medida necessária com prestadores de serviços que apoiem atividades administrativas, tecnológicas, contábeis ou operacionais, bem como com autoridades públicas quando houver obrigação ou fundamento legal. A empresa deverá limitar o compartilhamento ao necessário para a finalidade correspondente.</p>
-   <h4>5. Armazenamento e segurança</h4><p>Os dados serão mantidos pelo período necessário às finalidades informadas e ao cumprimento de prazos legais, regulatórios ou de defesa de direitos. Devem ser adotadas medidas técnicas e administrativas razoáveis para proteger os dados contra acessos não autorizados e situações acidentais ou ilícitas de destruição, perda, alteração ou divulgação.</p>
-   <h4>6. Direitos dos titulares</h4><p>Nos termos da LGPD, o titular poderá solicitar confirmação da existência de tratamento, acesso, correção, anonimização, bloqueio ou eliminação nos casos legais, portabilidade quando aplicável, informação sobre compartilhamentos, revogação do consentimento e demais direitos previstos em lei.</p>
-   <h4>7. Cookies e tecnologias semelhantes</h4><p>O site poderá utilizar cookies estritamente necessários ao seu funcionamento. Caso sejam implementados cookies de análise, publicidade ou outras tecnologias não essenciais, esta política deverá ser atualizada para explicar suas finalidades e oferecer os controles ou escolhas legalmente exigidos.</p>
-   <h4>8. Links externos</h4><p>O site poderá conter links para páginas de terceiros. A empresa não controla as políticas e práticas de privacidade desses ambientes, cabendo ao visitante consultá-las diretamente.</p>
-   <h4>9. Atualizações e contato</h4><p>Esta política poderá ser atualizada para refletir alterações legais ou operacionais. A versão vigente será disponibilizada nesta página. Para exercer direitos ou esclarecer dúvidas, entre em contato pelos dados cadastrais indicados no rodapé.</p>
-   <p><strong>Última atualização: 3 de dezembro de 2026.</strong></p>
-  </article>
- </div>
-</section>
-<section id="termos" style="background:var(--paper)">
- <div class="wrap">
-  <div class="section-head"><div class="kicker">Regras de utilização</div><h2>Termos e Condições de Uso</h2><p>Condições gerais para acesso e utilização deste site institucional.</p></div>
-<article class="legal-card">
-   <h3>1. Aceitação</h3><p>Ao acessar este site, o usuário declara que leu e compreendeu estes Termos e Condições de Uso. Caso não concorde com alguma disposição, deverá interromper a navegação.</p>
-   <h4>2. Finalidade do site</h4><p>Este site tem caráter institucional e informativo, apresentando a empresa e suas áreas de atuação. As informações não constituem proposta comercial vinculante, orçamento definitivo ou garantia de contratação.</p>
-   <h4>3. Solicitações e contratação</h4><p>Pedidos de contato ou orçamento estão sujeitos à análise da necessidade apresentada, disponibilidade, visita técnica quando necessária, definição de escopo, preço, prazo e formalização das condições entre as partes. A contratação somente será considerada concluída após a aceitação expressa das condições comerciais aplicáveis.</p>
-   <h4>4. Uso permitido</h4><p>O usuário compromete-se a utilizar o site de forma lícita, sem tentar comprometer sua segurança, acessar áreas não autorizadas, inserir conteúdo malicioso ou praticar atos que prejudiquem a empresa ou terceiros.</p>
-   <h4>5. Propriedade intelectual</h4><p>Os textos, elementos visuais, marcas e demais conteúdos deste site são protegidos pela legislação aplicável. Não é permitida sua reprodução ou utilização comercial sem autorização, salvo nas hipóteses permitidas por lei.</p>
-   <h4>6. Precisão das informações e disponibilidade</h4><p>A empresa busca manter as informações claras e atualizadas, mas não garante que o site esteja permanentemente disponível ou livre de erros. Conteúdos e serviços descritos poderão ser alterados, corrigidos ou removidos.</p>
-   <h4>7. Links e serviços de terceiros</h4><p>Links externos são disponibilizados apenas para conveniência. A empresa não se responsabiliza pelo conteúdo, disponibilidade, segurança ou práticas de terceiros.</p>
-   <h4>8. Limitação de responsabilidade</h4><p>Na extensão permitida pela legislação, a empresa não será responsável por danos decorrentes de indisponibilidade temporária, falhas de conexão, uso inadequado do site ou decisões tomadas exclusivamente com base em informações gerais aqui publicadas. Esta disposição não afasta responsabilidades que não possam ser limitadas por lei.</p>
-   <h4>9. Privacidade</h4><p>O tratamento de dados pessoais relacionado à navegação e aos contatos seguirá a Política de Privacidade, observada a legislação brasileira aplicável, especialmente a LGPD.</p>
-   <h4>10. Legislação e foro</h4><p>Estes termos são regidos pelas leis da República Federativa do Brasil. Eventuais controvérsias serão submetidas ao foro competente, respeitadas as regras legais de competência e proteção do consumidor, quando aplicáveis.</p>
-   <h4>11. Alterações</h4><p>Estes termos poderão ser atualizados a qualquer momento. A versão publicada nesta página será a referência para o uso do site a partir de sua disponibilização.</p>
-   <p><strong>Última atualização: 3 de dezembro de 2026.</strong></p>
-  </article>
- </div>
-</section>
-</main>
-<footer id="contato">
- <div class="wrap">
-  <div class="footer-grid">
-   <div><div class="footer-brand">RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA</div><p>Construção civil, manutenção, instalações e serviços de acabamento.</p></div>
-   <div><h3 class="footer-title">Contato e endereço</h3><p>Rua Dragões da Independência, nº 49<br>Vila Gustavo – São Paulo/SP<br>CEP 02253-000</p><p>Telefone: (11) 9733-5725</p></div>
-   <div><h3 class="footer-title">Dados cadastrais</h3><p><strong>Razão social:</strong> RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA</p><p><strong>CNPJ:</strong> 55.401.557/0001-26</p><p><strong>Natureza jurídica:</strong> Sociedade Empresária Limitada</p><p><strong>Porte:</strong> EPP</p><p><strong>Situação cadastral:</strong> Ativa</p></div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <a href="#inicio" class="logo" target="_self">
+    <span class="logo-mark"><i class="fas fa-house-chimney"></i></span>
+    <span>Grupo <em>Quinto</em></span>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#servicos" target="_self">Serviços</a></li>
+    <li><a href="#como-funciona" target="_self">Como Funciona</a></li>
+    <li><a href="#vantagens" target="_self">Vantagens</a></li>
+    <li><a href="#faq" target="_self">Dúvidas Frequentes</a></li>
+    <li><a href="#contato" target="_self">Contato</a></li>
+  </ul>
+  <a class="nav-cta" href="https://wa.me/5511986403802?text=Ol%C3%A1%21%20Gostaria%20de%20falar%20com%20um%20atendente.">
+    <i class="fab fa-whatsapp"></i>WhatsApp
+  </a>
+  <button class="mobile-toggle" id="menuToggle" aria-label="Abrir menu"><i class="fas fa-bars"></i></button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-grid">
+    <div>
+      <div class="hero-badge animate visible">
+        <i class="fas fa-circle-check"></i>Central de atendimento · Disponível 24 horas
+      </div>
+      <h1 class="animate visible">Conte com o <span>suporte do Grupo Quinto</span></h1>
+      <p class="animate visible delay-1">
+        Precisa de ajuda? Nossa central reúne os canais de suporte e atendimento do Grupo Quinto.
+        Envie sua solicitação pelo WhatsApp a qualquer hora, todos os dias.
+      </p>
+      <div class="hero-actions animate visible delay-2">
+        <a class="btn-wa" href="https://wa.me/5511986403802?text=Ol%C3%A1%21%20Quero%20falar%20com%20um%20atendente%20do%20Grupo%20Quinto.">
+          <i class="fab fa-whatsapp"></i>Falar no WhatsApp
+        </a>
+        <a class="btn-ghost" href="#faq" target="_self">
+          <i class="fas fa-circle-question"></i>Ver dúvidas frequentes
+        </a>
+      </div>
+      <div class="hero-trust animate visible delay-3">
+        <div><i class="fas fa-clock"></i>Canal disponível 24 horas</div>
+        <div><i class="fas fa-user-headset"></i>Suporte e orientação</div>
+        <div><i class="fas fa-shield-halved"></i>Dados protegidos</div>
+      </div>
+    </div>
+    <div class="hero-card animate visible delay-2">
+      <h3><i class="fas fa-headset"></i>Como podemos ajudar</h3>
+      <div class="hero-card-item">
+        <div class="ic"><i class="fas fa-file-contract"></i></div>
+        <p><strong>Informações e orientações</strong>Esclareça dúvidas e solicite orientações sobre nossos serviços</p>
+      </div>
+      <div class="hero-card-item">
+        <div class="ic"><i class="fas fa-screwdriver-wrench"></i></div>
+        <p><strong>Suporte ao cliente</strong>Registre sua solicitação e acompanhe o atendimento</p>
+      </div>
+      <div class="hero-card-item">
+        <div class="ic"><i class="fas fa-key"></i></div>
+        <p><strong>Atendimento especializado</strong>Conte com orientação para sua necessidade</p>
+      </div>
+    </div>
   </div>
-  <div class="legal-line"><span>© 2026 RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA. Todos os direitos reservados.</span><span>Política de Privacidade · Termos e Condições de Uso</span></div>
- </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="services" id="servicos">
+  <div class="container">
+    <div class="section-header animate">
+      <span class="section-label">Central de suporte</span>
+      <h2>Atendimento e suporte em um só lugar</h2>
+      <p>Escolha o tipo de suporte e envie sua solicitação pelo WhatsApp, a qualquer hora.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card animate delay-1">
+        <div class="service-icon ic-red"><i class="fas fa-file-contract"></i></div>
+        <h3>Dúvidas e orientações</h3>
+        <p>Receba orientações e esclareça dúvidas sobre os serviços e procedimentos do Grupo Quinto.</p>
+        <a class="card-btn wa" href="https://wa.me/5511986403802?text=Ol%C3%A1%21%20Preciso%20de%20orienta%C3%A7%C3%A3o%20e%20suporte.">
+          <i class="fab fa-whatsapp"></i>Falar com o suporte
+        </a>
+      </div><div class="service-card animate delay-3">
+        <div class="service-icon ic-navy"><i class="fas fa-screwdriver-wrench"></i></div>
+        <h3>Solicitações e acompanhamento</h3>
+        <p>Registre sua necessidade e acompanhe o andamento da solicitação com nossa equipe.</p>
+        <a class="card-btn wa" href="https://wa.me/5511986403802?text=Ol%C3%A1%21%20Preciso%20solicitar%20um%20reparo%20no%20im%C3%B3vel.">
+          <i class="fab fa-whatsapp"></i>Acompanhar solicitação
+        </a>
+      </div>
+      <div class="service-card animate delay-4">
+        <div class="service-icon ic-orange"><i class="fas fa-user-xmark"></i></div>
+        <h3>Outros assuntos</h3>
+        <p>Fale com nossa equipe para receber informações e direcionamento sobre outros assuntos.</p>
+        <a class="card-btn wa" href="https://wa.me/5511986403802?text=Ol%C3%A1%21%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20rescis%C3%A3o%20do%20contrato.">
+          <i class="fab fa-whatsapp"></i>Falar com atendente
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como-funciona">
+  <div class="container">
+    <div class="section-header animate">
+      <span class="section-label">Processo</span>
+      <h2>Como funciona o atendimento</h2>
+      <p>Três passos simples para entrar em contato com nossa central.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step-line"></div>
+      <div class="step-card animate delay-1">
+        <div class="step-num">1</div>
+        <h3>Acesse nosso WhatsApp</h3>
+        <p>Use qualquer botão de atendimento para iniciar uma conversa com nossa central.</p>
+      </div>
+      <div class="step-card animate delay-2">
+        <div class="step-num">2</div>
+        <h3>Descreva o que você precisa</h3>
+        <p>Explique sua dúvida ou solicitação e, se possível, informe os dados necessários para identificarmos o atendimento.</p>
+      </div>
+      <div class="step-card animate delay-3">
+        <div class="step-num">3</div>
+        <h3>Receba a solução</h3>
+        <p>Nossa central recebe mensagens 24 horas por dia. O tempo de resposta pode variar conforme a demanda.</p>
+      </div>
+    </div>
+    <div class="steps-cta animate">
+      <a class="btn-wa" href="https://wa.me/5511986403802?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20atendimento.">
+        <i class="fab fa-whatsapp"></i>Iniciar atendimento agora
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- VANTAGENS -->
+<section class="advantages" id="vantagens">
+  <div class="container">
+    <div class="section-header animate">
+      <span class="section-label">Diferenciais</span>
+      <h2>Conte com a central do Grupo Quinto</h2>
+      <p>Suporte acessível para orientar você sempre que precisar.</p>
+    </div>
+    <div class="adv-grid">
+      <div class="adv-item animate delay-1">
+        <div class="ic"><i class="fas fa-user-check"></i></div>
+        <h4>Sem robôs</h4>
+        <p>Nossa equipe está preparada para receber sua solicitação e orientar os próximos passos.</p>
+      </div>
+      <div class="adv-item animate delay-2">
+        <div class="ic"><i class="fas fa-bolt"></i></div>
+        <h4>Rápido e prático</h4>
+        <p>Envie sua mensagem pelo WhatsApp de forma simples e prática.</p>
+      </div>
+      <div class="adv-item animate delay-3">
+        <div class="ic"><i class="fas fa-shield-halved"></i></div>
+        <h4>Sigilo e segurança</h4>
+        <p>Tratamos as informações conforme a legislação aplicável e a política de privacidade.</p>
+      </div>
+      <div class="adv-item animate delay-4">
+        <div class="ic"><i class="fas fa-clock"></i></div>
+        <h4>Sempre disponível</h4>
+        <p>O canal para envio de solicitações fica disponível 24 horas por dia, todos os dias.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="section-header animate">
+      <span class="section-label">Dúvidas Frequentes</span>
+      <h2>Dúvidas sobre nosso atendimento</h2>
+      <p>Não encontrou sua resposta? Fale com a gente no WhatsApp.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item animate">
+        <button class="faq-question">Como entro em contato com o suporte?
+          <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>Clique em um dos botões de WhatsApp para enviar sua solicitação à central de atendimento do Grupo Quinto.</p></div>
+      </div>
+      <div class="faq-item animate delay-1">
+        <button class="faq-question">O atendimento funciona em quais horários?
+          <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>O canal digital está disponível 24 horas por dia para receber mensagens e solicitações. O retorno da equipe pode variar conforme a demanda.</p></div>
+      </div>
+      <div class="faq-item animate delay-2">
+        <button class="faq-question">Que informações devo enviar?
+          <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>Descreva sua dúvida ou necessidade e compartilhe apenas as informações necessárias para que a equipe possa localizar e tratar sua solicitação.</p></div>
+      </div>
+      <div class="faq-item animate delay-3">
+        <button class="faq-question">Como acompanho minha solicitação?
+          <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>Entre em contato pelo WhatsApp e informe os dados do atendimento anterior, se houver, para que a equipe possa orientar você.</p></div>
+      </div>
+      <div class="faq-item animate delay-4">
+        <button class="faq-question">O atendimento pelo WhatsApp tem custo?
+          <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>O WhatsApp é uma plataforma de terceiros. Podem ser aplicadas as condições de uso e os custos de conexão ou dados da sua operadora.</p></div>
+      </div>
+      <div class="faq-item animate delay-4">
+        <button class="faq-question">Posso enviar uma mensagem fora do horário comercial?
+          <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>Sim. O canal recebe mensagens 24 horas por dia, inclusive aos finais de semana e feriados.</p></div>
+      </div>
+      <div class="faq-item animate delay-4">
+        <button class="faq-question">O suporte funciona 24 horas por dia?
+          <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>Você pode enviar sua solicitação a qualquer hora. O prazo de retorno da equipe pode variar de acordo com o volume e a natureza dos atendimentos.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final" id="contato">
+  <div class="container">
+    <div class="animate">
+      <h2>Estamos prontos para <span>ajudar você</span></h2>
+      <p>Fale com a central do Grupo Quinto pelo WhatsApp. O canal para envio de solicitações está disponível 24 horas por dia.</p>
+      <a class="btn-wa" href="https://wa.me/5511986403802?text=Ol%C3%A1%21%20Preciso%20de%20atendimento%20da%20central%20de%20suporte.">
+        <i class="fab fa-whatsapp"></i>Chamar no WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <a href="#inicio" class="logo" target="_self">
+        <span class="logo-mark"><i class="fas fa-house-chimney"></i></span>
+        <span>Grupo <em>Quinto</em></span>
+      </a>
+      <p class="footer-desc">Central digital de suporte e atendimento do Grupo Quinto, com canal de contato pelo WhatsApp disponível 24 horas por dia.</p>
+    </div>
+    <div>
+      <h4>Navegação</h4>
+      <ul class="footer-links">
+        <li><a href="#servicos" target="_self"><i class="fas fa-chevron-right"></i>Serviços</a></li>
+        <li><a href="#como-funciona" target="_self"><i class="fas fa-chevron-right"></i>Como Funciona</a></li>
+        <li><a href="#vantagens" target="_self"><i class="fas fa-chevron-right"></i>Vantagens</a></li>
+        <li><a href="#faq" target="_self"><i class="fas fa-chevron-right"></i>Dúvidas Frequentes</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Atendimento</h4>
+      <ul class="footer-links">
+        <li><a href="https://wa.me/5511986403802?text=Ol%C3%A1%21%20Gostaria%20de%20atendimento."><i class="fab fa-whatsapp"></i>WhatsApp: (11) 98640-3802</a></li>
+        <li><a href="#contato" target="_self"><i class="fas fa-clock"></i>Canal digital · 24 horas por dia</a></li>
+        <li><a href="#contato" target="_self"><i class="fas fa-inbox"></i>Retorno conforme a demanda</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-company">
+    <strong>RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA</strong> · CNPJ: 55.401.557/0001-26<br>
+    Endereço: Rua Dragões da Independência, nº 49, Vila Gustavo – São Paulo/SP · CEP 02253-000
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Grupo Quinto · Central de Suporte. Todos os direitos reservados.</span>
+    <div class="footer-legal">
+      <button onclick="openModal('privacy')"><i class="fas fa-lock"></i>Política de Privacidade</button>
+      <button onclick="openModal('terms')"><i class="fas fa-file-contract"></i>Termos de Uso</button>
+    </div>
+  </div>
 </footer>
+
+<!-- BOTÃO FLUTUANTE WHATSAPP -->
+<a class="wa-float" href="https://wa.me/5511986403802?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20atendimento."
+   aria-label="Falar no WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+  <div class="modal-card" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal()" aria-label="Fechar">&times;</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script>
+// ---------- Animações de scroll ----------
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.animate').forEach(el => observer.observe(el));
+
+// ---------- Navbar scroll ----------
+window.addEventListener('scroll', () => {
+  document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+});
+
+// ---------- Menu mobile ----------
+const navLinks = document.getElementById('navLinks');
+document.getElementById('menuToggle').addEventListener('click', () => navLinks.classList.toggle('active'));
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('active')));
+
+// ---------- FAQ (acordeão) ----------
+document.querySelectorAll('.faq-item').forEach(item => {
+  const btn = item.querySelector('.faq-question');
+  const ans = item.querySelector('.faq-answer');
+  btn.addEventListener('click', () => {
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(o => {
+      o.classList.remove('open');
+      o.querySelector('.faq-answer').style.maxHeight = null;
+    });
+    if (!isOpen) {
+      item.classList.add('open');
+      ans.style.maxHeight = ans.scrollHeight + 'px';
+    }
+  });
+});
+
+// ---------- Modal ----------
+const modalContent = {
+  privacy: `
+    <span class="modal-tag">Privacidade</span>
+    <h2>Política de Privacidade</h2>
+    <p><strong>Última atualização:</strong> 17 de setembro de 2026</p>
+    <h3>1. Coleta de Dados</h3>
+    <p>Coletamos apenas as informações necessárias para prestar o atendimento solicitado, como nome, telefone, dados do contrato de locação e o conteúdo da sua solicitação.</p>
+    <h3>2. Uso das Informações</h3>
+    <p>As informações são utilizadas exclusivamente para:</p>
+    <ul>
+      <li>Processar suas solicitações de atendimento;</li>
+      <li>Registrar e acompanhar solicitações de reparo;</li>
+      <li>Esclarecer dúvidas contratuais;</li>
+      <li>Cumprir obrigações legais.</li>
+    </ul>
+    <h3>3. Proteção dos Dados</h3>
+    <p>Adotamos medidas técnicas e administrativas para proteger seus dados contra acessos não autorizados, vazamentos ou tratamento inadequado.</p>
+    <h3>4. Seus Direitos (LGPD)</h3>
+    <p>Nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você pode solicitar a confirmação, o acesso, a correção, a anonimização ou a eliminação dos seus dados pessoais a qualquer momento pelo nosso canal de atendimento.</p>
+    <h3>5. Compartilhamento</h3>
+    <p>Não vendemos, alugamos ou comercializamos seus dados pessoais. O compartilhamento ocorre apenas quando estritamente necessário para a execução do serviço ou por determinação legal.</p>
+    <h3>6. Alterações</h3>
+    <p>Esta política pode ser atualizada periodicamente. Recomendamos a revisão regular desta página.</p>
+  `,
+  terms: `
+    <span class="modal-tag">Termos</span>
+    <h2>Termos de Uso</h2>
+    <p><strong>Última atualização:</strong> 17 de setembro de 2026</p>
+    <h3>1. Aceitação</h3>
+    <p>Ao utilizar esta central de suporte, você concorda com estes termos e condições de uso. Caso não concorde, por favor, não utilize os serviços disponibilizados.</p>
+    <h3>2. Serviços Oferecidos</h3>
+    <p>Este site disponibiliza canais digitais para:</p>
+    <ul>
+      <li>Atendimento de dúvidas contratuais;</li>
+      <li>Registro e acompanhamento de reparos;</li>
+      <li>Informações sobre rescisão e renovação.</li>
+    </ul>
+    <h3>3. Responsabilidades do Usuário</h3>
+    <p>Você se compromete a fornecer informações verdadeiras e precisas. O uso indevido do canal de atendimento pode resultar na recusa ou suspensão do atendimento.</p>
+    <h3>4. Atendimento via WhatsApp</h3>
+    <p>Ao clicar nos botões de atendimento, você será redirecionado ao WhatsApp, plataforma de terceiros, ficando sujeito também aos termos de uso da mesma.</p>
+    <h3>5. Disponibilidade</h3>
+    <p>Nos esforçamos para responder em até 2 minutos no horário comercial, mas não garantimos funcionamento ininterrupto, podendo haver atrasos por motivos de força maior.</p>
+    <h3>6. Limitação de Responsabilidade</h3>
+    <p>Não nos responsabilizamos por falhas de conectividade do usuário, informações incorretas fornecidas pelo próprio usuário ou danos decorrentes do uso inadequado do site.</p>
+    <h3>7. Alterações dos Termos</h3>
+    <p>Estes termos podem ser alterados a qualquer momento. O uso continuado do site após as alterações constitui aceitação dos novos termos.</p>
+  `
+};
+
+function openModal(type) {
+  document.getElementById('modalContent').innerHTML = modalContent[type];
+  document.getElementById('modalOverlay').classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal(event) {
+  if (!event || event.target.id === 'modalOverlay') {
+    document.getElementById('modalOverlay').classList.remove('active');
+    document.body.style.overflow = '';
+  }
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+// ---------- Âncoras na mesma guia ----------
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.setAttribute('target', '_self');
+  link.addEventListener('click', function(e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+});
+</script>
 </body>
 </html>
