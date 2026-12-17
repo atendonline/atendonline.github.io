@@ -1,226 +1,305 @@
 <!DOCTYPE html>
-
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="Portal de atendimento da Orleans Assessoria e Serviços Administrativos Ltda. Solicite atendimento e fale com nossa equipe." name="description"/>
-<meta content="#b7ff00" name="theme-color"/>
-<title>Portal de Atendimento</title>
-<style>
-:root{--green:#b7ff00;--green-dark:#659900;--ink:#172015;--muted:#687267;--light:#f7faf5;--line:#e8eee3}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.65;background:#fff}
-a{color:inherit;text-decoration:none}
-header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
-.nav{max-width:1120px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{font-size:24px;font-weight:800;letter-spacing:-1px}.logo span{color:var(--green-dark)}
-nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
-nav a{font-size:13px;font-weight:700}nav a:hover{color:var(--green-dark)}
-.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--green);color:#172015;border:0;border-radius:9px;padding:13px 21px;font-weight:800;font-size:14px;cursor:pointer;transition:.2s}
-.btn:hover{background:#a8ec00;transform:translateY(-1px)}
-.hero{background:linear-gradient(120deg,#f7ffe9,#fff);padding:82px 22px}
-.hero-inner,.container,.footer-inner{max-width:1050px;margin:auto}
-.hero-inner{display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:center}
-.tag{display:inline-block;background:#efffd0;color:#557e00;border-radius:30px;padding:6px 12px;font-size:11px;font-weight:800;letter-spacing:.5px;margin-bottom:18px}
-h1{font-size:clamp(36px,5vw,55px);line-height:1.12;letter-spacing:-2px;margin-bottom:20px}
-h1 span{color:var(--green-dark)}
-.hero p,.section-intro{color:var(--muted);font-size:15px;margin-bottom:25px}
-.hero-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px;box-shadow:0 15px 45px #1720150d}
-.symbol{width:52px;height:52px;display:grid;place-items:center;background:var(--green);border-radius:14px;font-size:25px;margin-bottom:18px}
-.hero-card h2{font-size:21px;margin-bottom:8px}.hero-card p{font-size:14px;margin-bottom:18px}
-section.content{padding:72px 22px}
-.heading{text-align:center;max-width:650px;margin:0 auto 38px}
-.heading h2{font-size:31px;letter-spacing:-1px;margin-bottom:10px}
-.heading p{color:var(--muted);font-size:14px}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.step{padding:25px;background:var(--light);border:1px solid var(--line);border-radius:13px}
-.num{width:36px;height:36px;display:grid;place-items:center;background:var(--green);border-radius:10px;font-weight:800;margin-bottom:14px}
-.step h3{font-size:17px;margin-bottom:8px}.step p{font-size:13px;color:var(--muted)}
-.soft{background:var(--light)}
-.center{text-align:center}
-.cta{background:#172015;color:#fff;text-align:center;padding:60px 22px}
-.cta h2{font-size:31px;margin-bottom:10px}.cta p{color:#c7d0c2;margin-bottom:22px}
-.page{display:none;min-height:60vh;padding:62px 22px}
-.page.active{display:block}
-.page-content{max-width:900px;margin:auto}
-.page-content h1{font-size:34px;letter-spacing:-1px;margin-bottom:22px}
-.page-content h2{font-size:19px;margin:25px 0 8px}
-.page-content p,.page-content li{font-size:14px;color:#596258;margin-bottom:12px}
-.page-content ul{padding-left:22px;margin-bottom:14px}
-.notice{background:#f5f9ef;border-left:4px solid var(--green-dark);padding:14px 17px;margin:20px 0;border-radius:4px;font-size:13px;color:#45513e}
-footer{background:#111a10;color:#fff;padding:43px 22px 18px}
-.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
-footer h2,footer h3{font-size:17px;margin-bottom:12px}
-footer p,footer a{display:block;font-size:11px;color:#bdc6b8;margin-bottom:7px}
-footer a:hover{color:var(--green)}
-.footer-bottom{max-width:1050px;margin:28px auto 0;padding-top:16px;border-top:1px solid #344031;text-align:center}
-.footer-bottom p{font-size:10px;color:#9ca796;margin:3px 0}
-.whatsapp{position:fixed;right:20px;bottom:20px;width:59px;height:59px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:27px;box-shadow:0 5px 20px #0003;z-index:20}
-@media(max-width:760px){.nav{align-items:flex-start;flex-direction:column}nav{gap:13px}.hero{padding:58px 20px}.hero-inner{grid-template-columns:1fr;gap:28px}.steps{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.heading h2,.cta h2{font-size:26px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA. Apresentação institucional e informações sobre serviços de manutenção e construção.">
+  <meta name="theme-color" content="#153b35">
+  <title>RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA | Página Institucional</title>
+  <style>
+    :root {
+      --green: #153b35;
+      --green-2: #1e594d;
+      --lime: #c6e36b;
+      --ink: #1d2926;
+      --muted: #66736e;
+      --paper: #f5f7f3;
+      --white: #fff;
+      --line: #e2e9e3;
+      --soft: #eaf0e8;
+      --shadow: 0 18px 50px rgba(21,59,53,.10);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink); background: var(--paper); line-height: 1.65;
+    }
+    a { color: inherit; }
+    .topline { height: 7px; background: var(--lime); }
+    header {
+      background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+      position: sticky; top: 0; z-index: 10; backdrop-filter: blur(12px);
+    }
+    .nav {
+      max-width: 1160px; margin: auto; padding: 17px 24px; display: flex;
+      align-items: center; justify-content: space-between; gap: 24px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; min-width: 0; }
+    .brand-mark {
+      width: 42px; height: 42px; flex: 0 0 42px; border-radius: 13px;
+      display: grid; place-items: center; background: var(--green); color: var(--lime);
+      font-weight: 850; letter-spacing: -1px;
+    }
+    .brand-name { font-size: 13px; line-height: 1.25; font-weight: 850; letter-spacing: .035em; max-width: 245px; }
+    .navlinks { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; }
+    .navlinks a { text-decoration: none; font-size: 13px; font-weight: 700; color: #43524c; }
+    .navlinks a:hover { color: var(--green-2); }
+    .hero {
+      background: var(--green); color: white; position: relative; overflow: hidden;
+    }
+    .hero::after {
+      content: ""; position: absolute; width: 540px; height: 540px; border: 1px solid rgba(198,227,107,.22);
+      border-radius: 50%; right: -130px; top: -230px; box-shadow: 0 0 0 55px rgba(198,227,107,.035), 0 0 0 110px rgba(198,227,107,.025);
+    }
+    .hero-inner {
+      max-width: 1160px; margin: auto; padding: 92px 24px 100px; position: relative; z-index: 1;
+      display: grid; grid-template-columns: 1.35fr .65fr; gap: 50px; align-items: center;
+    }
+    .eyebrow { color: var(--lime); text-transform: uppercase; letter-spacing: .16em; font-size: 11px; font-weight: 850; }
+    h1 { font-size: clamp(36px, 5.2vw, 62px); line-height: 1.04; letter-spacing: -.045em; margin: 18px 0 22px; max-width: 760px; }
+    .hero p { color: #dce8e1; max-width: 650px; font-size: 17px; margin: 0; }
+    .hero-card {
+      background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.17);
+      border-radius: 22px; padding: 28px; box-shadow: 0 22px 60px rgba(0,0,0,.10);
+    }
+    .hero-card .small { color: var(--lime); font-size: 11px; font-weight: 850; text-transform: uppercase; letter-spacing: .12em; }
+    .hero-card strong { display: block; font-size: 22px; line-height: 1.25; margin: 12px 0; }
+    .hero-card p { font-size: 14px; }
+    .section { max-width: 1160px; margin: auto; padding: 78px 24px; }
+    .section-head { max-width: 720px; margin-bottom: 34px; }
+    .kicker { color: var(--green-2); font-size: 11px; font-weight: 850; text-transform: uppercase; letter-spacing: .15em; }
+    h2 { font-size: clamp(28px, 3.4vw, 40px); letter-spacing: -.035em; line-height: 1.12; margin: 10px 0 14px; color: var(--green); }
+    .lead { color: var(--muted); font-size: 16px; margin: 0; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .panel { background: var(--white); border: 1px solid var(--line); border-radius: 18px; padding: 28px; box-shadow: var(--shadow); }
+    .panel h3 { margin: 0 0 10px; color: var(--green); font-size: 19px; }
+    .panel p { margin: 0; color: var(--muted); }
+    .values { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; margin-top: 22px; }
+    .value { background: var(--soft); border-radius: 16px; padding: 22px; }
+    .value b { color: var(--green); display: block; margin-bottom: 6px; }
+    .value span { color: var(--muted); font-size: 14px; }
+    .services { background: #edf2ec; }
+    .services-inner { max-width: 1160px; margin: auto; padding: 76px 24px; }
+    .service-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+    .service { background: white; border: 1px solid var(--line); border-radius: 17px; padding: 25px; }
+    .service-num { color: #8aa54a; font-weight: 900; font-size: 12px; letter-spacing: .1em; }
+    .service h3 { color: var(--green); margin: 10px 0 8px; font-size: 18px; }
+    .service p { margin: 0; color: var(--muted); font-size: 14px; }
+    .legal-section { border-top: 1px solid var(--line); }
+    .legal-content { max-width: 850px; }
+    .legal-content h3 { color: var(--green); margin: 28px 0 7px; font-size: 17px; }
+    .legal-content p, .legal-content li { color: var(--muted); font-size: 14px; }
+    .legal-content ul { padding-left: 21px; }
+    .company-band { background: var(--green); color: white; }
+    .company-band-inner { max-width: 1160px; padding: 50px 24px; margin: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: center; }
+    .company-band h2 { color: white; font-size: 27px; }
+    .company-band p { color: #dce8e1; margin: 0; }
+    .company-data { border-left: 2px solid var(--lime); padding-left: 22px; font-size: 14px; color: #e6eee9; }
+    footer { background: #102d28; color: #d5e0da; }
+    .footer-inner { max-width: 1160px; margin: auto; padding: 30px 24px 24px; }
+    .footer-top { display: flex; justify-content: space-between; gap: 24px; align-items: flex-start; flex-wrap: wrap; }
+    .footer-company { font-size: 12px; line-height: 1.7; color: #c3d0c8; }
+    .footer-company strong { color: white; font-size: 13px; }
+    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .footer-links a { color: #dce8e1; font-size: 12px; text-decoration: none; }
+    .footer-links a:hover { text-decoration: underline; }
+    .copyright { border-top: 1px solid rgba(255,255,255,.13); margin-top: 24px; padding-top: 17px; color: #aabbb1; font-size: 11px; }
+    @media (max-width: 760px) {
+      .nav { align-items: flex-start; flex-direction: column; gap: 13px; }
+      .navlinks { gap: 13px 18px; }
+      .hero-inner, .about-grid, .company-band-inner { grid-template-columns: 1fr; }
+      .hero-inner { padding-top: 66px; padding-bottom: 72px; gap: 30px; }
+      .values, .service-grid { grid-template-columns: 1fr; }
+      .section, .services-inner { padding-top: 58px; padding-bottom: 58px; }
+      .company-data { border-left: 0; border-top: 2px solid var(--lime); padding: 18px 0 0; }
+    }
+  </style>
 </head>
 <body>
-<header>
-<div class="nav">
-<a class="logo" href="#inicio" onclick="showPage('home');return false">Central de Atendimento</a>
-<nav aria-label="Navegação principal">
-<a href="#inicio" onclick="showPage('home');return false">Início</a>
-<a href="#sobre" onclick="showPage('about');return false">Sobre nós</a>
-<a href="#privacidade" onclick="showPage('privacy');return false">Privacidade</a>
-<a href="#termos" onclick="showPage('terms');return false">Termos de uso</a>
-<a class="btn" href="https://wa.me/5528981193433?text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20atendimento.%20Poderiam%20me%20ajudar%3F" rel="noopener" target="_blank">Solicitar atendimento</a>
-</nav>
-</div>
-</header>
-<main id="home">
-<div class="hero" id="inicio">
-<div class="hero-inner">
-<div>
-<span class="tag">Central de Atendimento</span>
-<h1>Estamos aqui para <span>ajudar você.</span></h1>
-<p>Precisa de ajuda ou deseja esclarecer alguma questão? Entre em contato com nossa equipe, apresente sua solicitação e receba orientação conforme o assunto e os serviços efetivamente oferecidos pela empresa.</p>
-<a class="btn" href="https://wa.me/5528981193433?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20atendimento.%20Poderiam%20me%20orientar%3F" rel="noopener" target="_blank">Solicitar atendimento →</a>
-</div>
-<div class="hero-card">
-<div class="symbol">✳</div>
-<h2>Fale com nossa equipe</h2>
-<p>Use o WhatsApp para iniciar uma conversa e informar como podemos ajudar.</p>
-<a class="btn" href="https://wa.me/5528981193433?text=Ol%C3%A1%21%20Gostaria%20de%20iniciar%20um%20atendimento.%20Poderiam%20me%20passar%20as%20informa%C3%A7%C3%B5es%3F" rel="noopener" style="width:100%" target="_blank">Iniciar atendimento</a>
-</div>
-</div>
-</div>
-<section class="content">
-<div class="container">
-<div class="heading"><h2>Como funciona o atendimento?</h2><p>Um caminho simples para apresentar sua necessidade e receber retorno da equipe.</p></div>
-<div class="steps">
-<article class="step"><div class="num">01</div><h3>Entre em contato</h3><p>Clique em um dos botões e abra uma conversa pelo WhatsApp.</p></article>
-<article class="step"><div class="num">02</div><h3>Explique sua necessidade</h3><p>Informe o motivo do contato e compartilhe apenas os dados necessários ao atendimento.</p></article>
-<article class="step"><div class="num">03</div><h3>Receba orientação</h3><p>A equipe analisará sua mensagem e dará retorno conforme a disponibilidade e a natureza da solicitação.</p></article>
-</div>
-</div>
-</section>
-<section class="content soft">
-<div class="container center"><div class="heading"><h2>Atendimento com respeito e clareza</h2><p>Valorizamos a comunicação transparente, a cordialidade e a atenção às solicitações recebidas.</p></div>
-<a class="btn" href="https://wa.me/5528981193433?text=Ol%C3%A1%21%20Gostaria%20de%20falar%20com%20a%20equipe%20e%20tirar%20algumas%20d%C3%BAvidas." rel="noopener" target="_blank">Falar com nossa equipe →</a>
-</div>
-</section>
-<div class="cta"><h2>Precisa de atendimento?</h2><p>Envie sua solicitação pelo nosso canal de contato.</p><a class="btn" href="https://wa.me/5528981193433?text=Ol%C3%A1%21%20Preciso%20de%20suporte.%20Poderiam%20me%20ajudar%2C%20por%20favor%3F" rel="noopener" target="_blank">Solicitar suporte agora</a></div>
-</main>
-<section class="page" id="about">
-<div class="page-content">
-<h1>Sobre nós</h1>
-<p>A <strong>Orleans Assessoria e Serviços Administrativos Ltda.</strong> disponibiliza este portal como canal de apresentação institucional e contato para recebimento de solicitações. Buscamos manter uma comunicação respeitosa, clara e organizada com as pessoas que entram em contato com a empresa.</p>
-<h2>Nosso propósito</h2>
-<p>Nosso propósito é receber as manifestações dos usuários, compreender o assunto apresentado e orientar ou encaminhar a solicitação de acordo com a natureza da demanda e com as atividades efetivamente desenvolvidas pela empresa.</p>
-<h2>Nosso compromisso</h2>
-<p>Valorizamos a cordialidade, a transparência nas informações, a proteção de dados pessoais e o respeito aos direitos dos consumidores e usuários. As solicitações são tratadas conforme sua natureza e a disponibilidade dos canais de atendimento.</p>
-<h2>Identificação da empresa</h2>
-<p><strong>Razão social:</strong> Orleans Assessoria e Serviços Administrativos Ltda.</p>
-<p><strong>CNPJ:</strong> 32.860.782/0001-25</p>
-<p><strong>Endereço:</strong> Avenida Raimundo Pereira de Magalhães, nº 8806, Vila Mirante, São Paulo – SP, CEP 02957-030.</p>
-<a class="btn" href="https://wa.me/5528981193433?text=Ol%C3%A1%21%20Entrei%20em%20contato%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." rel="noopener" target="_blank">Entre em contato</a>
-</div>
-</section>
-<section class="page" id="privacy">
-<div class="page-content">
-<h1>Política de Privacidade</h1>
-<p><strong>Orleans Assessoria e Serviços Administrativos Ltda.</strong> — CNPJ 32.860.782/0001-25.</p>
-<p>Esta Política explica, em linguagem clara, como tratamos dados pessoais relacionados ao acesso a este portal e às solicitações enviadas por nossos canais de atendimento. O tratamento observa a Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD) e as demais normas aplicáveis.</p>
-<div class="notice">Ao utilizar os canais de contato, evite enviar dados pessoais sensíveis, documentos ou informações financeiras, salvo quando forem estritamente necessários e solicitados por um canal adequado. Nunca compartilhe senhas ou códigos de autenticação.</div>
-<h2>1. Quem é responsável pelo tratamento</h2>
-<p>O responsável pelas atividades de tratamento descritas nesta Política é Orleans Assessoria e Serviços Administrativos Ltda., CNPJ 32.860.782/0001-25, com endereço na Avenida Raimundo Pereira de Magalhães, nº 8806, Vila Mirante, São Paulo – SP, CEP 02957-030.</p>
-<h2>2. Quais dados pessoais podem ser tratados</h2>
-<p>Dependendo da forma de interação, poderemos tratar: (a) dados de identificação e contato, como nome, telefone e endereço de e-mail; (b) conteúdo das mensagens e informações que você decidir fornecer sobre sua solicitação; e (c) dados técnicos básicos de navegação, como endereço IP, data e hora de acesso, tipo de dispositivo e registros necessários à segurança, quando coletados pela infraestrutura do site ou por ferramentas utilizadas.</p>
-<p>Não solicitamos que você forneça dados pessoais sensíveis pelo formulário ou canal público do site. Caso informações dessa natureza sejam estritamente necessárias em uma situação específica, o tratamento deverá observar as hipóteses e salvaguardas previstas na legislação.</p>
-<h2>3. Para quais finalidades utilizamos os dados</h2>
-<p>Os dados poderão ser utilizados para receber, identificar e responder solicitações; manter comunicação relacionada ao atendimento; prestar informações sobre os serviços efetivamente oferecidos; organizar registros e acompanhar demandas; proteger o portal e prevenir fraudes ou usos indevidos; e cumprir obrigações legais, regulatórias ou exercer direitos em processos administrativos, judiciais ou arbitrais.</p>
-<h2>4. Bases legais</h2>
-<p>O tratamento será realizado somente quando houver uma base legal aplicável, conforme o caso, incluindo procedimentos preliminares relacionados a contrato, execução de contrato, cumprimento de obrigação legal ou regulatória, exercício regular de direitos, legítimo interesse — após avaliação de necessidade e equilíbrio de direitos — ou consentimento, quando necessário. A base legal dependerá da finalidade e das circunstâncias concretas de cada tratamento.</p>
-<h2>5. Compartilhamento de dados</h2>
-<p>Não comercializamos dados pessoais. Poderemos compartilhar informações com fornecedores que apoiem a operação do portal, hospedagem, segurança, comunicação e atendimento, sempre na medida necessária e observadas as obrigações de confidencialidade e proteção de dados. Também poderá haver compartilhamento para cumprir a lei, atender ordem de autoridade competente, proteger direitos ou responder a solicitações legítimas. Quando o contato ocorrer pelo WhatsApp, os dados também serão tratados pela plataforma conforme suas próprias políticas e condições.</p>
-<h2>6. Transferência internacional</h2>
-<p>Alguns fornecedores de tecnologia ou plataformas de comunicação podem armazenar ou processar dados em outros países. Quando houver transferência internacional, ela deverá observar os requisitos e mecanismos previstos na LGPD e na regulamentação aplicável.</p>
-<h2>7. Armazenamento e segurança</h2>
-<p>Adotamos medidas técnicas e administrativas razoáveis e compatíveis com a natureza das informações para reduzir riscos de acesso não autorizado, perda, alteração ou divulgação indevida. Os dados serão mantidos pelo período necessário às finalidades do tratamento e ao cumprimento de obrigações legais, regulatórias ou ao exercício regular de direitos. O prazo poderá variar conforme o tipo de dado e a situação.</p>
-<h2>8. Direitos do titular</h2>
-<p>Nos termos da LGPD e observadas as condições legais, você poderá solicitar confirmação da existência de tratamento, acesso aos dados, correção de dados incompletos ou desatualizados, anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em desconformidade, portabilidade quando regulamentada e aplicável, informação sobre compartilhamentos, informação sobre a possibilidade de não fornecer consentimento e suas consequências, revogação do consentimento e revisão de decisões tomadas unicamente com base em tratamento automatizado, quando cabível.</p>
-<h2>9. Como exercer seus direitos</h2>
-<p>Para encaminhar uma solicitação relacionada aos seus dados pessoais, entre em contato pelo canal de atendimento indicado nesta página e identifique o assunto como “Privacidade e Proteção de Dados”. Poderemos solicitar informações razoáveis para confirmar sua identidade e proteger seus dados contra solicitações feitas por terceiros. Responderemos nos prazos e condições previstos na legislação.</p>
-<h2>10. Cookies e tecnologias semelhantes</h2>
-<p>Este portal foi estruturado para funcionar sem exigir cadastro ou cookies próprios de publicidade. O navegador, o serviço de hospedagem ou recursos técnicos de terceiros podem processar dados técnicos necessários à entrega, estabilidade e segurança do site. Se forem adicionadas ferramentas de análise, publicidade ou cookies não essenciais, esta Política deverá ser atualizada e os mecanismos de transparência e consentimento aplicáveis deverão ser disponibilizados antes de sua utilização.</p>
-<h2>11. Links e serviços de terceiros</h2>
-<p>O portal contém links que direcionam ao WhatsApp. Ao acessar esse serviço, você passa a utilizar uma plataforma independente, sujeita aos termos, controles e políticas de privacidade de seu respectivo fornecedor. Recomendamos que consulte essas informações antes de compartilhar dados pela plataforma.</p>
-<h2>12. Dados de crianças e adolescentes</h2>
-<p>Este portal não é direcionado especificamente a crianças. Caso seja necessário tratar dados pessoais de crianças ou adolescentes, o tratamento deverá observar as exigências legais aplicáveis e o melhor interesse da criança ou adolescente.</p>
-<h2>13. Atualizações desta Política</h2>
-<p>Esta Política poderá ser atualizada para refletir mudanças legais, operacionais ou tecnológicas. A versão vigente ficará disponível nesta página, com a data de atualização indicada abaixo.</p>
-<h2>14. Contato</h2>
-<p>Para dúvidas ou solicitações relacionadas à privacidade e proteção de dados, utilize o canal de atendimento da empresa pelo WhatsApp, informando o assunto da solicitação. Dados cadastrais: Orleans Assessoria e Serviços Administrativos Ltda., CNPJ 32.860.782/0001-25, Avenida Raimundo Pereira de Magalhães, nº 8806, Vila Mirante, São Paulo – SP, CEP 02957-030.</p>
-<p><strong>Última atualização: 19 de novembro de 2026.</strong></p>
-<a class="btn" href="https://wa.me/5528981193433?text=Ol%C3%A1%21%20Gostaria%20de%20falar%20sobre%20privacidade%20e%20tratamento%20de%20dados.%20Poderiam%20me%20orientar%3F" rel="noopener" target="_blank">Contato sobre privacidade</a>
-</div>
-</section>
-<section class="page" id="terms">
-<div class="page-content">
-<h1>Termos de Uso</h1>
-<p>Estes Termos de Uso regulam o acesso e a utilização do portal institucional e de atendimento da <strong>Orleans Assessoria e Serviços Administrativos Ltda.</strong>, CNPJ 32.860.782/0001-25. Ao navegar pelo portal, você declara estar ciente destas condições. Se não concordar com elas, recomendamos que não utilize o portal.</p>
-<h2>1. Finalidade do portal</h2>
-<p>O portal tem finalidade informativa e institucional e disponibiliza um canal para que usuários entrem em contato com a empresa e apresentem solicitações. As informações publicadas não constituem, por si só, proposta comercial, oferta vinculante, aconselhamento profissional individualizado ou garantia de contratação ou resultado.</p>
-<h2>2. Atendimento e solicitações</h2>
-<p>O envio de uma mensagem não garante resposta imediata, disponibilidade contínua, contratação de serviço ou resolução de uma demanda. Cada solicitação será avaliada conforme seu conteúdo, a natureza do assunto, os serviços efetivamente oferecidos e a disponibilidade da equipe. Quando necessário, poderão ser solicitadas informações adicionais pertinentes.</p>
-<h2>3. Uso adequado</h2>
-<p>O usuário compromete-se a utilizar o portal de forma lícita e responsável; fornecer informações verdadeiras quando decidir apresentá-las; não enviar conteúdo ilegal, ofensivo, fraudulento ou que viole direitos de terceiros; não tentar comprometer a segurança, disponibilidade ou funcionamento do portal; e não utilizar os canais para spam, ameaças ou atividades não autorizadas.</p>
-<h2>4. Proteção de informações</h2>
-<p>O usuário deve evitar enviar senhas, códigos de autenticação, dados completos de cartões, informações bancárias ou documentos pessoais por canais inadequados. O tratamento de dados pessoais relacionado ao portal está descrito na Política de Privacidade, que integra estes Termos para fins de transparência.</p>
-<h2>5. Informações e disponibilidade</h2>
-<p>Buscamos manter as informações do portal corretas e atualizadas, mas não garantimos que todo conteúdo esteja permanentemente completo, livre de erros ou disponível sem interrupções. Poderemos corrigir, atualizar, suspender ou modificar conteúdos e funcionalidades quando necessário, respeitados os direitos previstos em lei.</p>
-<h2>6. Links de terceiros</h2>
-<p>O portal oferece acesso ao WhatsApp como canal externo de comunicação. Esse serviço é operado por terceiro e possui termos, políticas, disponibilidade e práticas próprias. A empresa não controla integralmente plataformas externas, e sua utilização também está sujeita às condições estabelecidas por seus respectivos fornecedores.</p>
-<h2>7. Propriedade intelectual</h2>
-<p>Os textos, elementos visuais, marcas e demais conteúdos próprios do portal são protegidos pela legislação aplicável. É vedada sua reprodução, distribuição ou exploração comercial sem autorização, salvo nas hipóteses permitidas por lei. Marcas e serviços de terceiros pertencem a seus respectivos titulares.</p>
-<h2>8. Responsabilidades</h2>
-<p>Nenhuma disposição destes Termos exclui ou limita direitos ou responsabilidades que não possam ser afastados pela legislação brasileira, especialmente as normas de proteção do consumidor. O usuário é responsável pelo uso que faz do portal e pela veracidade das informações que voluntariamente fornece, observados os direitos e garantias legais.</p>
-<h2>9. Privacidade e dados pessoais</h2>
-<p>O tratamento de dados pessoais relacionado ao uso do portal é explicado na Política de Privacidade. Recomendamos sua leitura antes de enviar informações pelos canais de atendimento.</p>
-<h2>10. Alterações dos Termos</h2>
-<p>Estes Termos poderão ser atualizados para refletir alterações no portal, nos serviços ou na legislação. A versão vigente será disponibilizada nesta página. O uso continuado do portal após a publicação de alterações representa ciência da versão atualizada, sem prejuízo dos direitos assegurados por lei.</p>
-<h2>11. Legislação e solução de conflitos</h2>
-<p>Estes Termos são interpretados de acordo com as leis da República Federativa do Brasil. Eventuais controvérsias serão submetidas às autoridades e aos órgãos competentes, respeitadas as regras legais de competência e os direitos do consumidor.</p>
-<h2>12. Identificação e contato</h2>
-<p>Orleans Assessoria e Serviços Administrativos Ltda. — CNPJ 32.860.782/0001-25. Endereço: Avenida Raimundo Pereira de Magalhães, nº 8806, Vila Mirante, São Paulo – SP, CEP 02957-030. Para dúvidas sobre estes Termos, entre em contato pelo canal de atendimento no WhatsApp.</p>
-<p><strong>Última atualização: 19 de novembro de 2026.</strong></p>
-<a class="btn" href="https://wa.me/5528981193433?text=Ol%C3%A1%21%20Gostaria%20de%20falar%20com%20a%20empresa.%20Poderiam%20me%20atender%3F" rel="noopener" target="_blank">Falar com a empresa</a>
-</div>
-</section>
-<footer>
-<div class="footer-inner">
-<div class="footer-grid">
-<div><h2>Central de Atendimento</h2><p>Canal institucional de atendimento.</p></div>
-<div><h3>Institucional</h3><a href="#sobre" onclick="showPage('about');return false">Sobre nós</a><a href="#privacidade" onclick="showPage('privacy');return false">Política de privacidade</a><a href="#termos" onclick="showPage('terms');return false">Termos de uso</a></div>
-<div><h3>Atendimento</h3><a href="https://wa.me/5528981193433?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20conversar%20pelo%20WhatsApp." rel="noopener" target="_blank">Fale pelo WhatsApp</a><p>Canal sujeito à disponibilidade da equipe.</p></div>
-</div>
-<div class="footer-bottom">
-<p>RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA | CNPJ: 55.401.557/0001-26</p>
-<p>Rua Dragões da Independência, nº 49, Vila Gustavo – São Paulo/SP · CEP 02253-000</p>
-<p>© 2026 RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA. Todos os direitos reservados.</p>
-</div>
-</div>
-</footer>
-<a aria-label="Solicitar atendimento pelo WhatsApp" class="whatsapp" href="https://wa.me/5528981193433?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20falar%20com%20a%20equipe.%20Poderiam%20me%20ajudar%3F" rel="noopener" target="_blank"><svg aria-hidden="true" focusable="false" height="32" viewbox="0 0 32 32" width="32" xmlns="http://www.w3.org/2000/svg"><path d="M16.04 3.2a12.5 12.5 0 0 0-10.7 18.95L3.7 28.8l6.82-1.79A12.5 12.5 0 1 0 16.04 3.2Zm0 22.7a10.2 10.2 0 0 1-5.2-1.43l-.37-.22-4.05 1.06 1.08-3.95-.24-.4a10.2 10.2 0 1 1 8.78 4.94Zm5.6-7.64c-.3-.15-1.78-.88-2.06-.98-.28-.1-.48-.15-.68.15-.2.3-.78.98-.95 1.18-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.38-.03-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.49-.5-.68-.51h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.03-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.78-.73 2.03-1.43.25-.7.25-1.3.17-1.43-.08-.13-.28-.2-.58-.35Z" fill="currentColor"></path></svg></a>
-<script>
-function showPage(page){
- const home=document.getElementById('home');
- document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
- if(page==='home'){home.style.display='block';}
- else{
-  home.style.display='none';
-  const target=document.getElementById(page);
-  if(target) target.classList.add('active');
- }
- window.scrollTo({top:0,behavior:'smooth'});
-}
-</script>
+  <div class="topline"></div>
+  <header>
+    <nav class="nav" aria-label="Navegação principal">
+      <a class="brand" href="#inicio">
+        <span class="brand-mark">R</span>
+        <span class="brand-name">RAMOS MANUTENÇÃO<br>E CONSTRUÇÃO LTDA</span>
+      </a>
+      <div class="navlinks">
+        <a href="#empresa">A empresa</a>
+        <a href="#atuacao">Áreas de atuação</a>
+        <a href="#privacidade">Privacidade</a>
+        <a href="#termos">Termos de uso</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-inner">
+        <div>
+          <div class="eyebrow">Apresentação institucional</div>
+          <h1>Manutenção e construção com responsabilidade.</h1>
+          <p>A RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA apresenta neste espaço suas informações institucionais e sua área de atuação, com foco em clareza, organização e responsabilidade na prestação de serviços.</p>
+        </div>
+        <aside class="hero-card">
+          <div class="small">Nossa empresa</div>
+          <strong>Compromisso com serviços de manutenção e construção.</strong>
+          <p>Atuação orientada pela atenção às necessidades de cada demanda, pela comunicação objetiva e pelo respeito às condições acordadas com cada cliente.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="empresa">
+      <div class="section-head">
+        <div class="kicker">Quem somos</div>
+        <h2>Uma empresa dedicada à manutenção e construção.</h2>
+        <p class="lead">A RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA é uma pessoa jurídica constituída no Brasil, com identificação empresarial e endereço informados nesta página institucional.</p>
+      </div>
+      <div class="about-grid">
+        <article class="panel">
+          <h3>Apresentação</h3>
+          <p>A empresa atua no segmento indicado por sua denominação empresarial, relacionado a atividades de manutenção e construção. Cada serviço deve ser definido conforme a necessidade apresentada, o escopo contratado e as condições técnicas aplicáveis.</p>
+        </article>
+        <article class="panel">
+          <h3>Forma de atuação</h3>
+          <p>Valorizamos uma comunicação clara sobre o objeto de cada contratação, o escopo dos trabalhos, as condições acordadas e as responsabilidades envolvidas. A execução de cada demanda depende de avaliação e alinhamento prévios com o contratante.</p>
+        </article>
+      </div>
+      <div class="values">
+        <div class="value"><b>Transparência</b><span>Informações objetivas sobre a empresa e sobre as condições de cada serviço.</span></div>
+        <div class="value"><b>Responsabilidade</b><span>Atenção ao escopo contratado e às condições técnicas aplicáveis.</span></div>
+        <div class="value"><b>Organização</b><span>Planejamento e alinhamento das etapas conforme cada demanda.</span></div>
+      </div>
+    </section>
+
+    <section class="services" id="atuacao">
+      <div class="services-inner">
+        <div class="section-head">
+          <div class="kicker">Áreas de atuação</div>
+          <h2>Manutenção e construção</h2>
+          <p class="lead">As atividades são definidas de acordo com o objeto de cada contratação e podem envolver, conforme o escopo efetivamente acordado, as seguintes frentes gerais:</p>
+        </div>
+        <div class="service-grid">
+          <article class="service">
+            <div class="service-num">01 / MANUTENÇÃO</div>
+            <h3>Serviços de manutenção</h3>
+            <p>Atividades de manutenção relacionadas a estruturas, ambientes e instalações, conforme avaliação da demanda e qualificação técnica necessária.</p>
+          </article>
+          <article class="service">
+            <div class="service-num">02 / CONSTRUÇÃO</div>
+            <h3>Serviços de construção</h3>
+            <p>Atividades do segmento de construção, de acordo com o escopo definido entre as partes e observadas as exigências técnicas e legais aplicáveis.</p>
+          </article>
+          <article class="service">
+            <div class="service-num">03 / PLANEJAMENTO</div>
+            <h3>Organização de demandas</h3>
+            <p>Alinhamento das necessidades, definição do escopo e organização das etapas e condições de execução de cada serviço contratado.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section legal-section" id="privacidade">
+      <div class="legal-content">
+        <div class="kicker">Documento institucional</div>
+        <h2>Política de Privacidade</h2>
+        <p><strong>Última atualização: 17 de dezembro de 2026.</strong></p>
+        <p>A RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA respeita a privacidade dos visitantes desta página e trata as informações pessoais de acordo com a legislação aplicável, especialmente a Lei nº 13.709/2018 — Lei Geral de Proteção de Dados Pessoais (LGPD).</p>
+
+        <h3>1. Sobre esta página</h3>
+        <p>Esta página tem finalidade institucional e informativa. Ela não possui formulário de cadastro, campo para envio de dados pessoais, área de pagamento ou ferramenta própria de criação de contas. Não solicitamos, por meio desta página, documentos pessoais, dados bancários ou informações financeiras.</p>
+
+        <h3>2. Dados pessoais e finalidade do tratamento</h3>
+        <p>Como não há formulário ou mecanismo próprio de coleta nesta página, a empresa não solicita diretamente dados pessoais dos visitantes por meio dos recursos aqui disponibilizados. Caso uma pessoa entre em contato com a empresa por um canal externo ou forneça informações em contexto de contratação, os dados eventualmente recebidos poderão ser tratados para responder à solicitação, avaliar uma demanda, executar procedimentos pré-contratuais ou cumprir obrigações legais e contratuais, conforme a finalidade aplicável.</p>
+
+        <h3>3. Dados técnicos de navegação</h3>
+        <p>O serviço de hospedagem utilizado para disponibilizar uma página na internet poderá registrar informações técnicas de acesso, como endereço IP, data e horário da solicitação, navegador e dados de funcionamento. Esses registros são administrados conforme as práticas e políticas do respectivo provedor de hospedagem. Esta página não implementa ferramenta própria de análise de tráfego ou publicidade comportamental.</p>
+
+        <h3>4. Cookies</h3>
+        <p>Esta página não instala intencionalmente cookies próprios para publicidade, rastreamento ou análise de comportamento. Recursos técnicos eventualmente utilizados pelo navegador ou pelo provedor de hospedagem podem estar sujeitos às configurações e políticas desses serviços.</p>
+
+        <h3>5. Compartilhamento de informações</h3>
+        <p>A empresa não comercializa dados pessoais obtidos por meio desta página. Informações recebidas em outros contextos poderão ser compartilhadas somente quando necessário para a finalidade informada, para execução de obrigações contratuais, cumprimento de dever legal ou regulatório, exercício regular de direitos ou atendimento de determinação de autoridade competente.</p>
+
+        <h3>6. Segurança e conservação</h3>
+        <p>São adotadas medidas administrativas compatíveis com a natureza das informações tratadas e com as finalidades do tratamento. O período de conservação de informações recebidas em relações comerciais dependerá da finalidade, das obrigações legais e regulatórias e da necessidade de exercício regular de direitos.</p>
+
+        <h3>7. Direitos dos titulares</h3>
+        <p>Nos termos da LGPD e observadas as condições legais, os titulares podem solicitar confirmação da existência de tratamento, acesso, correção, anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em desconformidade, além de outras providências previstas na legislação.</p>
+
+        <h3>8. Atualizações desta política</h3>
+        <p>Esta Política de Privacidade poderá ser atualizada para refletir alterações legais, operacionais ou nos recursos desta página. A versão vigente será a que estiver publicada neste endereço.</p>
+      </div>
+    </section>
+
+    <section class="section legal-section" id="termos">
+      <div class="legal-content">
+        <div class="kicker">Documento institucional</div>
+        <h2>Termos de Uso</h2>
+        <p><strong>Última atualização: 17 de dezembro de 2026.</strong></p>
+
+        <h3>1. Aceitação dos termos</h3>
+        <p>Ao acessar esta página, o visitante declara estar ciente destes Termos de Uso. Caso não concorde com alguma disposição, deverá interromper a navegação.</p>
+
+        <h3>2. Finalidade do conteúdo</h3>
+        <p>O conteúdo disponibilizado possui caráter institucional e informativo, destinado a apresentar a RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA e informações gerais sobre seu segmento de atuação. O conteúdo não constitui proposta comercial individual, orçamento, garantia de contratação ou compromisso de execução de serviço específico.</p>
+
+        <h3>3. Serviços e contratação</h3>
+        <p>Qualquer serviço dependerá de avaliação da demanda, definição do escopo, análise de viabilidade, alinhamento de prazos e condições e formalização entre as partes, quando aplicável. A descrição geral apresentada nesta página não substitui orçamento, contrato, projeto, memorial descritivo ou documento técnico específico.</p>
+
+        <h3>4. Uso adequado</h3>
+        <p>O visitante compromete-se a utilizar esta página de maneira lícita, sem praticar atos que possam comprometer sua disponibilidade, segurança ou funcionamento, nem tentar obter acesso não autorizado a sistemas ou informações.</p>
+
+        <h3>5. Propriedade intelectual</h3>
+        <p>Os textos, elementos gráficos e a organização visual desta página são destinados à apresentação institucional da empresa. A reprodução ou utilização de conteúdo protegido deve respeitar a legislação aplicável e os direitos de seus respectivos titulares.</p>
+
+        <h3>6. Limitação e atualização das informações</h3>
+        <p>São empregados esforços para manter as informações institucionais claras e atualizadas. Ainda assim, conteúdos gerais podem ser modificados, complementados ou removidos. Informações específicas de uma contratação prevalecerão quando formalizadas entre as partes em documento próprio.</p>
+
+        <h3>7. Privacidade</h3>
+        <p>O tratamento de informações pessoais relacionadas à navegação e a eventuais relações comerciais observa a Política de Privacidade desta página e a legislação aplicável, especialmente a LGPD.</p>
+
+        <h3>8. Legislação aplicável</h3>
+        <p>Estes Termos de Uso são interpretados de acordo com as leis da República Federativa do Brasil. Eventuais controvérsias serão submetidas às autoridades competentes, respeitadas as regras legais de competência e proteção aplicáveis.</p>
+
+        <h3>9. Vigência e alterações</h3>
+        <p>Estes termos permanecem aplicáveis enquanto esta página estiver disponível e poderão ser atualizados para refletir mudanças em seu conteúdo ou na legislação. A versão vigente será a publicada nesta página.</p>
+      </div>
+    </section>
+
+    <section class="company-band">
+      <div class="company-band-inner">
+        <div>
+          <div class="eyebrow">Informações empresariais</div>
+          <h2>RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA</h2>
+          <p>Apresentação institucional da empresa e de seu segmento de atuação.</p>
+        </div>
+        <div class="company-data">
+          <strong>CNPJ:</strong> 55.401.557/0001-26<br>
+          <strong>Endereço:</strong> Rua Dragões da Independência, nº 49, Vila Gustavo<br>
+          <strong>Município:</strong> São Paulo – SP<br>
+          <strong>CEP:</strong> 02253-000 · Brasil
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-company">
+          <strong>RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA</strong><br>
+          CNPJ: 55.401.557/0001-26<br>
+          Rua Dragões da Independência, nº 49, Vila Gustavo – São Paulo/SP · CEP 02253-000
+        </div>
+        <nav class="footer-links" aria-label="Links institucionais">
+          <a href="#empresa">A empresa</a>
+          <a href="#privacidade">Política de Privacidade</a>
+          <a href="#termos">Termos de Uso</a>
+        </nav>
+      </div>
+      <div class="copyright">© 2026 RAMOS MANUTENÇÃO E CONSTRUÇÃO LTDA. Todos os direitos reservados.</div>
+    </div>
+  </footer>
 </body>
 </html>
